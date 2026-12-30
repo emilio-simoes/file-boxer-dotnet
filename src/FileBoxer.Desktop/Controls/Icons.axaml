@@ -1,0 +1,49 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <!-- Every icon is drawn in a square of 24 units. A resource with the suffix "Brush" gives it a colour of its own. -->
+  <StreamGeometry x:Key="FolderIcon">M3.5,4 H9 L11.5,6.5 H20.5 A1.5,1.5 0 0 1 22,8 V18.5 A1.5,1.5 0 0 1 20.5,20 H3.5 A1.5,1.5 0 0 1 2,18.5 V5.5 A1.5,1.5 0 0 1 3.5,4 Z</StreamGeometry>
+  <StreamGeometry x:Key="FileIcon">F0 M6.5,2 H14 L19,7 V20.5 A1.5,1.5 0 0 1 17.5,22 H6.5 A1.5,1.5 0 0 1 5,20.5 V3.5 A1.5,1.5 0 0 1 6.5,2 Z M13,3.5 V8 H17.5 Z</StreamGeometry>
+  <StreamGeometry x:Key="TextFileIcon">F0 M6.5,2 H14 L19,7 V20.5 A1.5,1.5 0 0 1 17.5,22 H6.5 A1.5,1.5 0 0 1 5,20.5 V3.5 A1.5,1.5 0 0 1 6.5,2 Z M13,3.5 V8 H17.5 Z M8,11 V12.5 H16 V11 Z M8,14 V15.5 H16 V14 Z M8,17 V18.5 H13 V17 Z</StreamGeometry>
+  <StreamGeometry x:Key="ImageFileIcon">F0 M6.5,2 H14 L19,7 V20.5 A1.5,1.5 0 0 1 17.5,22 H6.5 A1.5,1.5 0 0 1 5,20.5 V3.5 A1.5,1.5 0 0 1 6.5,2 Z M13,3.5 V8 H17.5 Z M7,19 H17 L13.5,13 L11,17 L9.5,15 Z M8,10 V12.5 H10.5 V10 Z</StreamGeometry>
+  <StreamGeometry x:Key="AudioFileIcon">F0 M6.5,2 H14 L19,7 V20.5 A1.5,1.5 0 0 1 17.5,22 H6.5 A1.5,1.5 0 0 1 5,20.5 V3.5 A1.5,1.5 0 0 1 6.5,2 Z M13,3.5 V8 H17.5 Z M11.5,10 V15.2 A2.2,2.2 0 1 0 13,17.3 V12 H15.5 V10 Z</StreamGeometry>
+  <StreamGeometry x:Key="VideoFileIcon">F0 M6.5,2 H14 L19,7 V20.5 A1.5,1.5 0 0 1 17.5,22 H6.5 A1.5,1.5 0 0 1 5,20.5 V3.5 A1.5,1.5 0 0 1 6.5,2 Z M13,3.5 V8 H17.5 Z M9.5,11 V19 L16,15 Z</StreamGeometry>
+  <StreamGeometry x:Key="ArchiveFileIcon">F0 M6.5,2 H14 L19,7 V20.5 A1.5,1.5 0 0 1 17.5,22 H6.5 A1.5,1.5 0 0 1 5,20.5 V3.5 A1.5,1.5 0 0 1 6.5,2 Z M13,3.5 V8 H17.5 Z M8,4 V6 H10 V4 Z M10,6 V8 H12 V6 Z M8,8 V10 H10 V8 Z M10,10 V12 H12 V10 Z M8,13 V18 H12 V13 Z</StreamGeometry>
+  <StreamGeometry x:Key="DiskIcon">F0 M4.5,5 H19.5 L22,13 V18 A1.5,1.5 0 0 1 20.500,19.500 H3.5 A1.5,1.5 0 0 1 2,18 V13 Z M4,14 V17.5 H20 V14 Z M16,15 V16.5 H18.500 V15 Z</StreamGeometry>
+  <StreamGeometry x:Key="RecycleBinIcon">F0 M9,2.500 H15 V4.500 H20 V6.500 H4 V4.500 H9 Z M5.5,8 H18.500 L17.500,21.500 H6.500 Z M9,10 V19.500 H10.500 V10 Z M13.500,10 V19.500 H15 V10 Z</StreamGeometry>
+  <StreamGeometry x:Key="NewIcon">F0 M10.500,4 H13.500 V10.500 H20 V13.500 H13.500 V20 H10.500 V13.500 H4 V10.500 H10.500 Z</StreamGeometry>
+  <StreamGeometry x:Key="OpenIcon">F0 M3.5,4 H9 L11.5,6.5 H19 V9 H6.500 L4,18 L2,18.500 V5.5 A1.5,1.5 0 0 1 3.5,4 Z M7.500,10.500 H22.500 L20,20 H4.500 Z</StreamGeometry>
+  <StreamGeometry x:Key="AddFileIcon">F0 M4.5,2 H12 L17,7 V11 H15 V8.500 H10.500 V4 H5 V20 H11 V22 H4.5 A1.5,1.5 0 0 1 3,20.5 V3.5 A1.5,1.5 0 0 1 4.5,2 Z M16.500,13 H18.500 V16.500 H22 V18.500 H18.500 V22 H16.500 V18.500 H13 V16.500 H16.500 Z</StreamGeometry>
+  <StreamGeometry x:Key="NewFolderIcon">F0 M3.5,4 H9 L11.5,6.5 H20.5 A1.5,1.5 0 0 1 22,8 V18.5 A1.5,1.5 0 0 1 20.5,20 H3.5 A1.5,1.5 0 0 1 2,18.5 V5.5 A1.5,1.5 0 0 1 3.5,4 Z M11,9 V12 H8 V14 H11 V17 H13 V14 H16 V12 H13 V9 Z</StreamGeometry>
+  <StreamGeometry x:Key="ImportIcon">F0 M10.500,3 H13.500 V10 H17.500 L12,16 L6.500,10 H10.500 Z M3,15 H5.500 V18.500 H18.500 V15 H21 V21 H3 Z</StreamGeometry>
+  <StreamGeometry x:Key="ExportIcon">F0 M12,3 L17.500,9 H13.500 V16 H10.500 V9 H6.500 Z M3,15 H5.500 V18.500 H18.500 V15 H21 V21 H3 Z</StreamGeometry>
+  <StreamGeometry x:Key="RenameIcon">F0 M3,17 L14.500,5.500 L18.500,9.500 L7,21 H3 Z M16,4 L18,2 L22,6 L20,8 Z</StreamGeometry>
+  <StreamGeometry x:Key="DeleteIcon">F1 M5.5,3.5 L12,10 L18.500,3.500 L20.500,5.500 L14,12 L20.500,18.500 L18.500,20.500 L12,14 L5.500,20.500 L3.500,18.500 L10,12 L3.500,5.500 Z</StreamGeometry>
+  <StreamGeometry x:Key="CutIcon">F0 M7,3 L12.800,12 L18.500,3 L20,4.500 L14,14 A4,4 0 1 1 12.700,16 L12,14.800 L11.300,16 A4,4 0 1 1 10,14 L5.500,4.500 Z M7.500,15.500 A2,2 0 1 0 7.500,19.500 A2,2 0 1 0 7.500,15.500 Z M16.500,15.500 A2,2 0 1 0 16.500,19.500 A2,2 0 1 0 16.500,15.500 Z</StreamGeometry>
+  <StreamGeometry x:Key="CopyIcon">F0 M4,2 H15 V5 H13 V4 H5 V15 H6 V17 H3 V3 Z M8,7 H20 V22 H8 Z M10,9 V20 H18 V9 Z</StreamGeometry>
+  <StreamGeometry x:Key="PasteIcon">F0 M8,2 H16 V4 H20 V22 H4 V4 H8 Z M9.500,3.500 V6 H14.500 V3.500 Z M7,9 V11 H17 V9 Z M7,13 V15 H17 V13 Z M7,17 V19 H13 V17 Z</StreamGeometry>
+  <StreamGeometry x:Key="SearchIcon">F0 M10,2.500 A7.500,7.500 0 1 0 14.500,16 L20,21.500 L21.500,20 L16,14.500 A7.500,7.500 0 0 0 10,2.500 Z M10,5 A5,5 0 1 1 10,15 A5,5 0 1 1 10,5 Z</StreamGeometry>
+  <StreamGeometry x:Key="PropertiesIcon">F0 M12,2 A10,10 0 1 0 12,22 A10,10 0 1 0 12,2 Z M10.800,6 V8.500 H13.200 V6 Z M10.800,10.500 V18 H13.200 V10.500 Z</StreamGeometry>
+  <StreamGeometry x:Key="InformationIcon">F0 M12,2 A10,10 0 1 0 12,22 A10,10 0 1 0 12,2 Z M10.800,6 V8.500 H13.200 V6 Z M10.800,10.500 V18 H13.200 V10.500 Z</StreamGeometry>
+  <StreamGeometry x:Key="ErrorIcon">F0 M12,2 A10,10 0 1 0 12,22 A10,10 0 1 0 12,2 Z M10.800,6 V13.500 H13.200 V6 Z M10.800,15.500 V18 H13.200 V15.500 Z</StreamGeometry>
+  <StreamGeometry x:Key="QuestionIcon">F0 M12,2 A10,10 0 1 0 12,22 A10,10 0 1 0 12,2 Z M8,9.500 A4,4 0 1 1 13.200,13.300 V14.500 H10.800 V11.500 H12 A1.700,1.700 0 1 0 10.300,9.500 Z M10.800,16 V18.500 H13.200 V16 Z</StreamGeometry>
+  <StreamGeometry x:Key="BackIcon">M11,4 L13,6 L8.500,10.500 H21 V13.500 H8.500 L13,18 L11,20 L3,12 Z</StreamGeometry>
+  <StreamGeometry x:Key="ForwardIcon">M13,4 L11,6 L15.500,10.500 H3 V13.500 H15.500 L11,18 L13,20 L21,12 Z</StreamGeometry>
+  <StreamGeometry x:Key="UpIcon">M4,11 L6,13 L10.500,8.500 V21 H13.500 V8.500 L18,13 L20,11 L12,3 Z</StreamGeometry>
+  <StreamGeometry x:Key="RefreshIcon">M12,4 A8,8 0 0 1 17.700,6.300 L20,4 V10.500 H13.500 L16,8 A5.500,5.500 0 1 0 17.300,13.500 H19.900 A8,8 0 1 1 12,4 Z</StreamGeometry>
+
+  <SolidColorBrush x:Key="FolderIconBrush" Color="#F0A63C" />
+  <SolidColorBrush x:Key="NewFolderIconBrush" Color="#F0A63C" />
+  <SolidColorBrush x:Key="OpenIconBrush" Color="#F0A63C" />
+  <SolidColorBrush x:Key="DiskIconBrush" Color="#4A86D8" />
+  <SolidColorBrush x:Key="FileIconBrush" Color="#8C9BB0" />
+  <SolidColorBrush x:Key="TextFileIconBrush" Color="#5B8FD0" />
+  <SolidColorBrush x:Key="ImageFileIconBrush" Color="#3FA37C" />
+  <SolidColorBrush x:Key="AudioFileIconBrush" Color="#A66BC9" />
+  <SolidColorBrush x:Key="VideoFileIconBrush" Color="#D0607A" />
+  <SolidColorBrush x:Key="ArchiveFileIconBrush" Color="#C08A3E" />
+  <SolidColorBrush x:Key="NewIconBrush" Color="#3FA37C" />
+  <SolidColorBrush x:Key="DeleteIconBrush" Color="#D2504E" />
+  <SolidColorBrush x:Key="ErrorIconBrush" Color="#D2504E" />
+  <SolidColorBrush x:Key="InformationIconBrush" Color="#4A86D8" />
+  <SolidColorBrush x:Key="QuestionIconBrush" Color="#4A86D8" />
+</ResourceDictionary>

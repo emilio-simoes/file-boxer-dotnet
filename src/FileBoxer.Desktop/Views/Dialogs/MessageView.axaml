@@ -1,0 +1,20 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:FileBoxer.Desktop.ViewModels"
+             xmlns:d="using:FileBoxer.Desktop.ViewModels.Dialogs"
+             xmlns:c="using:FileBoxer.Desktop.Controls"
+             xmlns:l="using:FileBoxer.Desktop.Localization"
+             x:Class="FileBoxer.Desktop.Views.Dialogs.MessageView"
+             x:DataType="d:MessageViewModel">
+  <StackPanel Spacing="18" MaxWidth="520" MinWidth="320">
+    <Grid ColumnDefinitions="Auto,*" ColumnSpacing="14">
+      <c:Icon Classes="hint" Key="{Binding IconKey}" />
+      <SelectableTextBlock Grid.Column="1" Text="{Binding Message}" TextWrapping="Wrap" VerticalAlignment="Center" />
+    </Grid>
+    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8">
+      <Button Classes="dialog accent" Content="{l:Tr Yes}" Command="{Binding AcceptCommand}" IsVisible="{Binding IsQuestion}" />
+      <Button Classes="dialog" Content="{l:Tr No}" Command="{Binding CloseCommand}" IsVisible="{Binding IsQuestion}" />
+      <Button Classes="dialog accent" Content="{l:Tr Ok}" Command="{Binding CloseCommand}" IsVisible="{Binding !IsQuestion}" IsDefault="{Binding !IsQuestion}" />
+    </StackPanel>
+  </StackPanel>
+</UserControl>

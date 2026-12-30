@@ -1,0 +1,62 @@
+# FileBoxer
+
+Keeps files in virtual disks: single files that hold a compressed and encrypted file system. There is a desktop application, a command line tool
+and a .NET library, and the first two are built on the third.
+
+This is the .NET implementation. The [format of the disks](docs/disk-format.md) does not depend on the language.
+
+<img src="src/FileBoxer.Desktop/Assets/fileboxer.svg" width="128" alt="">
+
+- **Safe**: AES-256-GCM or ChaCha20-Poly1305. A changed or damaged byte is detected, and a crash never leaves a disk half-written.
+- **Compact**: Zstandard or Brotli. The disk only takes the space that its contents need.
+- **Complete**: recycle bin, search, backups, defragmentation, attributes, drag and drop, moving files between disks.
+- **In your language**: English, Portuguese, French and Spanish.
+
+## Use it
+
+It needs the [.NET 11 SDK](https://dotnet.microsoft.com/download).
+
+```sh
+dotnet run --project src/FileBoxer.Desktop            # the desktop application
+dotnet run --project src/FileBoxer.Cli -- --help      # the command line
+```
+
+To install the command line as `fbox`:
+
+```sh
+dotnet pack src/FileBoxer.Cli -o artifacts
+dotnet tool install --global FileBoxer.Cli --add-source artifacts
+```
+
+```sh
+export FILEBOXER_PASSWORD=...
+fbox create private.fbox --encryption Aes256Gcm --compression Zstandard
+fbox add private.fbox ~/Documents
+fbox find private.fbox "*.pdf" --json
+```
+
+## Work on it
+
+```sh
+dotnet build
+dotnet test
+```
+
+Set `FILEBOXER_SCREENSHOTS` to an existing folder when testing to get an image of every window in every language.
+
+| Document | About |
+|---|---|
+| [src/FileBoxer/README.md](src/FileBoxer/README.md) | Using the library |
+| [docs/cli.md](docs/cli.md) | The command line: scripts, passwords, exit codes |
+| [docs/architecture.md](docs/architecture.md) | The projects and why they are organised this way |
+| [docs/disk-format.md](docs/disk-format.md) | The format of a virtual disk, byte by byte |
+
+### Adding a language
+
+1. Copy `src/FileBoxer.Desktop/Localization/Strings.resx` to `Strings.<language>.resx` and translate it.
+2. Add the language to `Localizer.Languages`.
+3. Add it to the lists in `LocalizationTests`, which check that no text or placeholder is missing.
+
+## Licence
+
+[MIT](LICENSE)

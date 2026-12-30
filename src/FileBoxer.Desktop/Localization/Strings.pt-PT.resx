@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="About" xml:space="preserve"><value>Sobre o FileBoxer</value></data>
+  <data name="AboutText" xml:space="preserve"><value>Guarda ficheiros em discos virtuais comprimidos e encriptados.</value></data>
+  <data name="AccessedOn" xml:space="preserve"><value>Acedido</value></data>
+  <data name="AddFiles" xml:space="preserve"><value>Adicionar ficheiros</value></data>
+  <data name="Address" xml:space="preserve"><value>Endereço</value></data>
+  <data name="Advanced" xml:space="preserve"><value>Avançado</value></data>
+  <data name="AdvancedModeButton" xml:space="preserve"><value>Modo avançado…</value></data>
+  <data name="Algorithm" xml:space="preserve"><value>Algoritmo</value></data>
+  <data name="AllFiles" xml:space="preserve"><value>Todos os ficheiros</value></data>
+  <data name="And" xml:space="preserve"><value>e</value></data>
+  <data name="AtLeast" xml:space="preserve"><value>No mínimo</value></data>
+  <data name="AtMost" xml:space="preserve"><value>No máximo</value></data>
+  <data name="Attributes" xml:space="preserve"><value>Atributos</value></data>
+  <data name="Author" xml:space="preserve"><value>por {0}</value></data>
+  <data name="Back" xml:space="preserve"><value>Retroceder</value></data>
+  <data name="BackingUp" xml:space="preserve"><value>A criar a cópia de segurança</value></data>
+  <data name="BackupChooseDisk" xml:space="preserve"><value>Escolha o disco virtual a copiar</value></data>
+  <data name="BackupCreated" xml:space="preserve"><value>A cópia de segurança foi guardada em {0}.</value></data>
+  <data name="BackupFiles" xml:space="preserve"><value>Cópias de segurança do FileBoxer</value></data>
+  <data name="BackupTitle" xml:space="preserve"><value>Criar cópia de segurança</value></data>
+  <data name="Between" xml:space="preserve"><value>Entre</value></data>
+  <data name="Browse" xml:space="preserve"><value>Procurar…</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancelar</value></data>
+  <data name="CaseSensitive" xml:space="preserve"><value>Diferenciar maiúsculas</value></data>
+  <data name="ChangeFolder" xml:space="preserve"><value>Mudar de pasta</value></data>
+  <data name="ChangePassword" xml:space="preserve"><value>Mudar a palavra-passe</value></data>
+  <data name="ChangePasswordHint" xml:space="preserve"><value>As cópias de segurança já existentes deste disco mantêm a palavra-passe anterior.</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>_Limpar registo</value></data>
+  <data name="Close" xml:space="preserve"><value>Fechar</value></data>
+  <data name="CloseAll" xml:space="preserve"><value>_Fechar todos</value></data>
+  <data name="ClusterSize" xml:space="preserve"><value>Tamanho do cluster</value></data>
+  <data name="Compress" xml:space="preserve"><value>Comprimir os ficheiros</value></data>
+  <data name="Compressed" xml:space="preserve"><value>Comprimido</value></data>
+  <data name="ConfirmDelete" xml:space="preserve"><value>Eliminar definitivamente {0} item(ns)? Esta ação não pode ser anulada.</value></data>
+  <data name="ConfirmFormat" xml:space="preserve"><value>Eliminar definitivamente todo o conteúdo de “{0}”, incluindo a reciclagem? Esta ação não pode ser anulada.</value></data>
+  <data name="ConfirmPassword" xml:space="preserve"><value>Confirmar palavra-passe</value></data>
+  <data name="ConfirmReadOnly" xml:space="preserve"><value>Pretende continuar mesmo assim?</value></data>
+  <data name="ConfirmRecycle" xml:space="preserve"><value>Enviar {0} item(ns) para a reciclagem?</value></data>
+  <data name="ConfirmReplace" xml:space="preserve"><value>Pretende substituir os ficheiros existentes?</value></data>
+  <data name="ConfirmRestoreDefaults" xml:space="preserve"><value>Pretende repor as opções de origem?</value></data>
+  <data name="Contents" xml:space="preserve"><value>Conteúdo</value></data>
+  <data name="Copy" xml:space="preserve"><value>Copiar</value></data>
+  <data name="Copying" xml:space="preserve"><value>A copiar</value></data>
+  <data name="CopyTo" xml:space="preserve"><value>Copiar para…</value></data>
+  <data name="Create" xml:space="preserve"><value>Criar</value></data>
+  <data name="CreatedOn" xml:space="preserve"><value>Criado</value></data>
+  <data name="CreateFolder" xml:space="preserve"><value>Criar pasta</value></data>
+  <data name="CurrentPassword" xml:space="preserve"><value>Palavra-passe atual</value></data>
+  <data name="CustomSize" xml:space="preserve"><value>Tamanho</value></data>
+  <data name="Cut" xml:space="preserve"><value>Cortar</value></data>
+  <data name="Date" xml:space="preserve"><value>Data</value></data>
+  <data name="DebugWindow" xml:space="preserve"><value>Janela de _depuração</value></data>
+  <data name="Defragmented" xml:space="preserve"><value>Desfragmentado. O tamanho passou de {0} para {1}.</value></data>
+  <data name="Defragmenting" xml:space="preserve"><value>A desfragmentar</value></data>
+  <data name="Delete" xml:space="preserve"><value>Eliminar</value></data>
+  <data name="DetailsView" xml:space="preserve"><value>_Detalhes</value></data>
+  <data name="DiskClosed" xml:space="preserve"><value>{0} foi fechado.</value></data>
+  <data name="DiskFiles" xml:space="preserve"><value>Discos virtuais do FileBoxer</value></data>
+  <data name="DiskOpened" xml:space="preserve"><value>{0} foi aberto.</value></data>
+  <data name="DiskProperties" xml:space="preserve"><value>Propriedades do disco virtual</value></data>
+  <data name="DoNotAskAgain" xml:space="preserve"><value>Não mostrar outra vez</value></data>
+  <data name="EmptyFolder" xml:space="preserve"><value>Não há nada aqui.</value></data>
+  <data name="EmptyRecycleBin" xml:space="preserve"><value>Esvaziar a reciclagem</value></data>
+  <data name="Encrypt" xml:space="preserve"><value>Encriptar o disco com uma palavra-passe</value></data>
+  <data name="Encrypted" xml:space="preserve"><value>Encriptado</value></data>
+  <data name="Equal" xml:space="preserve"><value>Igual a</value></data>
+  <data name="Error" xml:space="preserve"><value>Erro</value></data>
+  <data name="ErrorAccessDenied" xml:space="preserve"><value>Não tem permissão para fazer isto.</value></data>
+  <data name="ErrorAlreadyExists" xml:space="preserve"><value>“{0}” já existe.</value></data>
+  <data name="ErrorBusy" xml:space="preserve"><value>O disco está ocupado. Tente novamente dentro de momentos.</value></data>
+  <data name="ErrorDamaged" xml:space="preserve"><value>O ficheiro está danificado.</value></data>
+  <data name="ErrorDiskFull" xml:space="preserve"><value>Não há espaço suficiente no disco virtual.</value></data>
+  <data name="ErrorDiskIsOpen" xml:space="preserve"><value>Esse disco virtual está aberto. Feche-o primeiro.</value></data>
+  <data name="ErrorFolderMissing" xml:space="preserve"><value>A pasta não existe.</value></data>
+  <data name="ErrorInvalidDateRange" xml:space="preserve"><value>Escolha datas válidas. A segunda não pode ser anterior à primeira.</value></data>
+  <data name="ErrorInvalidName" xml:space="preserve"><value>O nome não é válido. Não pode ser vazio, demasiado longo ou conter “/” ou “\”.</value></data>
+  <data name="ErrorInvalidOperation" xml:space="preserve"><value>Esta operação não é possível aqui.</value></data>
+  <data name="ErrorInvalidPattern" xml:space="preserve"><value>A expressão regular não é válida.</value></data>
+  <data name="ErrorInvalidSize" xml:space="preserve"><value>Escreva um tamanho válido, como 500 MB. O mínimo é {0}.</value></data>
+  <data name="ErrorInvalidSizeRange" xml:space="preserve"><value>Escreva tamanhos válidos, como 10 KB. O segundo não pode ser menor que o primeiro.</value></data>
+  <data name="ErrorLocationMissing" xml:space="preserve"><value>Escolha onde guardar o disco virtual.</value></data>
+  <data name="ErrorNotADisk" xml:space="preserve"><value>O ficheiro não é do FileBoxer.</value></data>
+  <data name="ErrorNotFound" xml:space="preserve"><value>“{0}” não existe.</value></data>
+  <data name="ErrorOther" xml:space="preserve"><value>A operação falhou: {0}</value></data>
+  <data name="ErrorPasswordMissing" xml:space="preserve"><value>A palavra-passe não pode estar vazia.</value></data>
+  <data name="ErrorPasswordsDiffer" xml:space="preserve"><value>As palavras-passe não são iguais.</value></data>
+  <data name="ErrorPasswordWrong" xml:space="preserve"><value>A palavra-passe está errada.</value></data>
+  <data name="ErrorReadOnly" xml:space="preserve"><value>“{0}” é só de leitura.</value></data>
+  <data name="ErrorReport" xml:space="preserve"><value>Relatório de erro</value></data>
+  <data name="ErrorReportComments" xml:space="preserve"><value>O que estava a fazer quando isto aconteceu? (opcional)</value></data>
+  <data name="ErrorReportDetails" xml:space="preserve"><value>Detalhes</value></data>
+  <data name="ErrorReportSaved" xml:space="preserve"><value>O relatório foi guardado. Pode anexá-lo quando comunicar o problema:</value></data>
+  <data name="ErrorReportText" xml:space="preserve"><value>Ocorreu um erro no FileBoxer. Pode guardar um relatório para ajudar a corrigi-lo. Nada é enviado automaticamente.</value></data>
+  <data name="ErrorUnsupportedVersion" xml:space="preserve"><value>Este ficheiro foi criado por uma versão incompatível do FileBoxer. Use essa versão para exportar os ficheiros e adicione-os a um novo disco virtual.</value></data>
+  <data name="ExactSize" xml:space="preserve"><value>{0} ({1:N0} bytes)</value></data>
+  <data name="Export" xml:space="preserve"><value>Exportar</value></data>
+  <data name="ExportedTo" xml:space="preserve"><value>Exportado para {0}.</value></data>
+  <data name="Exporting" xml:space="preserve"><value>A exportar</value></data>
+  <data name="ExportTo" xml:space="preserve"><value>Escolha a pasta para onde exportar</value></data>
+  <data name="File" xml:space="preserve"><value>Ficheiro</value></data>
+  <data name="FilesAndFolders" xml:space="preserve"><value>Ficheiros e pastas</value></data>
+  <data name="FileType" xml:space="preserve"><value>Ficheiro {0}</value></data>
+  <data name="Finish" xml:space="preserve"><value>Terminar</value></data>
+  <data name="FinishedPage" xml:space="preserve"><value>O disco virtual está pronto</value></data>
+  <data name="FinishedPageText" xml:space="preserve"><value>Carregue em “Terminar” para começar a usá-lo.</value></data>
+  <data name="Folder" xml:space="preserve"><value>Pasta</value></data>
+  <data name="FolderContents" xml:space="preserve"><value>{0} ficheiro(s), {1} pasta(s)</value></data>
+  <data name="FolderTree" xml:space="preserve"><value>_Pastas</value></data>
+  <data name="FormatTitle" xml:space="preserve"><value>Formatar disco virtual</value></data>
+  <data name="Forward" xml:space="preserve"><value>Avançar</value></data>
+  <data name="Fragmentation" xml:space="preserve"><value>Fragmentação</value></data>
+  <data name="FreeSpace" xml:space="preserve"><value>Espaço livre</value></data>
+  <data name="General" xml:space="preserve"><value>Geral</value></data>
+  <data name="Go" xml:space="preserve"><value>Ir</value></data>
+  <data name="Hidden" xml:space="preserve"><value>Oculto</value></data>
+  <data name="ImportFolder" xml:space="preserve"><value>Importar pasta</value></data>
+  <data name="Importing" xml:space="preserve"><value>A importar</value></data>
+  <data name="Label" xml:space="preserve"><value>Etiqueta</value></data>
+  <data name="Language" xml:space="preserve"><value>Idioma</value></data>
+  <data name="LargeIcons" xml:space="preserve"><value>Ícones _grandes</value></data>
+  <data name="LibraryVersion" xml:space="preserve"><value>Biblioteca FileBoxer {0}</value></data>
+  <data name="ListView" xml:space="preserve"><value>_Lista</value></data>
+  <data name="Location" xml:space="preserve"><value>Localização</value></data>
+  <data name="LocationPage" xml:space="preserve"><value>Localização</value></data>
+  <data name="LocationPageText" xml:space="preserve"><value>Escolha onde guardar o ficheiro que irá conter o disco virtual, e como o identificar.</value></data>
+  <data name="LogFolder" xml:space="preserve"><value>Pasta dos relatórios</value></data>
+  <data name="LogSaved" xml:space="preserve"><value>O registo foi guardado em {0}.</value></data>
+  <data name="MatchContains" xml:space="preserve"><value>Contém o texto</value></data>
+  <data name="MatchExact" xml:space="preserve"><value>Nome exato</value></data>
+  <data name="MatchRegex" xml:space="preserve"><value>Expressão regular</value></data>
+  <data name="MatchType" xml:space="preserve"><value>Tipo de comparação:</value></data>
+  <data name="MatchWildcard" xml:space="preserve"><value>Padrão (* e ?)</value></data>
+  <data name="MaximumSize" xml:space="preserve"><value>Tamanho máximo</value></data>
+  <data name="MenuAbout" xml:space="preserve"><value>_Sobre o FileBoxer</value></data>
+  <data name="MenuAddFiles" xml:space="preserve"><value>_Adicionar ficheiros…</value></data>
+  <data name="MenuBackup" xml:space="preserve"><value>Criar _cópia de segurança de um disco virtual…</value></data>
+  <data name="MenuBackupThis" xml:space="preserve"><value>Criar cópia de segurança d_este disco virtual…</value></data>
+  <data name="MenuClose" xml:space="preserve"><value>_Fechar disco virtual</value></data>
+  <data name="MenuCreateFolder" xml:space="preserve"><value>_Criar pasta…</value></data>
+  <data name="MenuDebug" xml:space="preserve"><value>_Depurar</value></data>
+  <data name="MenuDefragment" xml:space="preserve"><value>_Desfragmentar disco virtual</value></data>
+  <data name="MenuDisk" xml:space="preserve"><value>Disco vir_tual</value></data>
+  <data name="MenuDiskProperties" xml:space="preserve"><value>_Propriedades do disco virtual…</value></data>
+  <data name="MenuEdit" xml:space="preserve"><value>_Editar</value></data>
+  <data name="MenuExit" xml:space="preserve"><value>_Sair</value></data>
+  <data name="MenuExport" xml:space="preserve"><value>_Exportar…</value></data>
+  <data name="MenuFile" xml:space="preserve"><value>_Ficheiro</value></data>
+  <data name="MenuFormat" xml:space="preserve"><value>_Formatar disco virtual…</value></data>
+  <data name="MenuHelp" xml:space="preserve"><value>_Ajuda</value></data>
+  <data name="MenuImport" xml:space="preserve"><value>_Importar pasta…</value></data>
+  <data name="MenuNew" xml:space="preserve"><value>_Novo disco virtual…</value></data>
+  <data name="MenuOpen" xml:space="preserve"><value>_Abrir disco virtual…</value></data>
+  <data name="MenuOptions" xml:space="preserve"><value>_Opções…</value></data>
+  <data name="MenuRecent" xml:space="preserve"><value>Ficheiros _recentes</value></data>
+  <data name="MenuRestore" xml:space="preserve"><value>_Restaurar disco virtual…</value></data>
+  <data name="MenuTools" xml:space="preserve"><value>Fe_rramentas</value></data>
+  <data name="MenuVerify" xml:space="preserve"><value>_Verificar disco virtual</value></data>
+  <data name="MenuView" xml:space="preserve"><value>_Ver</value></data>
+  <data name="MenuWindow" xml:space="preserve"><value>_Janela</value></data>
+  <data name="ModifiedOn" xml:space="preserve"><value>Modificado</value></data>
+  <data name="MoreOptions" xml:space="preserve"><value>Mais opções</value></data>
+  <data name="MoveTo" xml:space="preserve"><value>Mover para…</value></data>
+  <data name="Moving" xml:space="preserve"><value>A mover</value></data>
+  <data name="Name" xml:space="preserve"><value>Nome</value></data>
+  <data name="NewDiskFileName" xml:space="preserve"><value>Novo disco virtual</value></data>
+  <data name="NewDiskTitle" xml:space="preserve"><value>Novo disco virtual</value></data>
+  <data name="NewFolder" xml:space="preserve"><value>Nova pasta</value></data>
+  <data name="NewPassword" xml:space="preserve"><value>Nova palavra-passe</value></data>
+  <data name="Next" xml:space="preserve"><value>Seguinte</value></data>
+  <data name="No" xml:space="preserve"><value>Não</value></data>
+  <data name="Ok" xml:space="preserve"><value>OK</value></data>
+  <data name="OnDay" xml:space="preserve"><value>No dia</value></data>
+  <data name="OnlyFiles" xml:space="preserve"><value>Só ficheiros</value></data>
+  <data name="OnlyFolders" xml:space="preserve"><value>Só pastas</value></data>
+  <data name="OpenDisk" xml:space="preserve"><value>Abrir disco virtual</value></data>
+  <data name="OpenDisks" xml:space="preserve"><value>Discos virtuais _abertos</value></data>
+  <data name="OpenEntry" xml:space="preserve"><value>_Abrir</value></data>
+  <data name="OpenFolder" xml:space="preserve"><value>Abrir a pasta</value></data>
+  <data name="OperationCancelled" xml:space="preserve"><value>Cancelado: {0}</value></data>
+  <data name="OptionAdvancedMode" xml:space="preserve"><value>Criar discos virtuais com um único formulário em vez de passo a passo</value></data>
+  <data name="OptionAssociation" xml:space="preserve"><value>Abrir os ficheiros .fbox com esta aplicação</value></data>
+  <data name="OptionDebugMode" xml:space="preserve"><value>Modo de depuração</value></data>
+  <data name="OptionDoubleClick" xml:space="preserve"><value>O duplo clique num ficheiro mostra as propriedades em vez de o exportar</value></data>
+  <data name="OptionErrorReports" xml:space="preserve"><value>Propor guardar um relatório quando ocorre um erro</value></data>
+  <data name="OptionErrorReportsHint" xml:space="preserve"><value>Os relatórios são guardados apenas neste computador. Não incluem o conteúdo dos seus ficheiros.</value></data>
+  <data name="Options" xml:space="preserve"><value>Opções</value></data>
+  <data name="OptionSaveLog" xml:space="preserve"><value>Guardar o registo de depuração ao sair</value></data>
+  <data name="OptionShowHidden" xml:space="preserve"><value>Mostrar ficheiros ocultos</value></data>
+  <data name="OptionsPage" xml:space="preserve"><value>Compressão e tamanho</value></data>
+  <data name="OptionsPageText" xml:space="preserve"><value>O ficheiro só ocupa o espaço de que o conteúdo precisa, até ao tamanho máximo.</value></data>
+  <data name="Others" xml:space="preserve"><value>Outros</value></data>
+  <data name="Owner" xml:space="preserve"><value>Dono</value></data>
+  <data name="Password" xml:space="preserve"><value>Palavra-passe</value></data>
+  <data name="PasswordChanged" xml:space="preserve"><value>A palavra-passe foi mudada.</value></data>
+  <data name="PasswordPrompt" xml:space="preserve"><value>Introduza a palavra-passe do disco virtual:</value></data>
+  <data name="PasswordTitle" xml:space="preserve"><value>Palavra-passe</value></data>
+  <data name="Paste" xml:space="preserve"><value>Colar</value></data>
+  <data name="Previous" xml:space="preserve"><value>Anterior</value></data>
+  <data name="Properties" xml:space="preserve"><value>Propriedades</value></data>
+  <data name="PropertiesOf" xml:space="preserve"><value>Propriedades de {0}</value></data>
+  <data name="ReadOnly" xml:space="preserve"><value>Só de leitura</value></data>
+  <data name="RecycleBin" xml:space="preserve"><value>Reciclagem</value></data>
+  <data name="Refresh" xml:space="preserve"><value>Atualizar</value></data>
+  <data name="Rename" xml:space="preserve"><value>Mudar o nome</value></data>
+  <data name="RestoreChooseBackup" xml:space="preserve"><value>Escolha a cópia de segurança a restaurar</value></data>
+  <data name="RestoreDefaults" xml:space="preserve"><value>Repor predefinições</value></data>
+  <data name="RestoreSelected" xml:space="preserve"><value>Restaurar itens selecionados</value></data>
+  <data name="RestoreTitle" xml:space="preserve"><value>Restaurar disco virtual</value></data>
+  <data name="Restoring" xml:space="preserve"><value>A restaurar a cópia de segurança</value></data>
+  <data name="ResultsFound" xml:space="preserve"><value>Resultados encontrados: {0}</value></data>
+  <data name="SaveAndClearLog" xml:space="preserve"><value>Guardar _e limpar registo</value></data>
+  <data name="SaveLog" xml:space="preserve"><value>_Guardar registo</value></data>
+  <data name="SaveLogOnExit" xml:space="preserve"><value>Guardar registo ao _sair</value></data>
+  <data name="SaveReport" xml:space="preserve"><value>Guardar relatório</value></data>
+  <data name="Search" xml:space="preserve"><value>Procurar</value></data>
+  <data name="SearchFolder" xml:space="preserve"><value>Pasta:</value></data>
+  <data name="SearchIn" xml:space="preserve"><value>Procurar em {0}</value></data>
+  <data name="SearchMenu" xml:space="preserve"><value>_Procurar…</value></data>
+  <data name="SearchPattern" xml:space="preserve"><value>O que procurar</value></data>
+  <data name="SecurityPage" xml:space="preserve"><value>Segurança</value></data>
+  <data name="SecurityPageText" xml:space="preserve"><value>Um disco virtual encriptado só pode ser aberto com a palavra-passe. Se a esquecer, não há forma de recuperar os ficheiros.</value></data>
+  <data name="SelectAll" xml:space="preserve"><value>Selecionar t_udo</value></data>
+  <data name="SelectionStatus" xml:space="preserve"><value>{0} selecionado(s), {1}</value></data>
+  <data name="SendToRecycleBin" xml:space="preserve"><value>Enviar para a reciclagem</value></data>
+  <data name="Since" xml:space="preserve"><value>Desde</value></data>
+  <data name="Size" xml:space="preserve"><value>Tamanho</value></data>
+  <data name="SizeCd" xml:space="preserve"><value>CD ({0})</value></data>
+  <data name="SizeCustom" xml:space="preserve"><value>Outro tamanho</value></data>
+  <data name="SizeDefault" xml:space="preserve"><value>Predefinido ({0})</value></data>
+  <data name="SizeDvd" xml:space="preserve"><value>DVD ({0})</value></data>
+  <data name="SizeExample" xml:space="preserve"><value>Por exemplo, 500 MB</value></data>
+  <data name="SizeOnDisk" xml:space="preserve"><value>Tamanho no disco</value></data>
+  <data name="SizeUnits" xml:space="preserve"><value>B,KB,MB,GB,TB,PB,EB</value></data>
+  <data name="SmallIcons" xml:space="preserve"><value>Ícones _pequenos</value></data>
+  <data name="SpaceStatus" xml:space="preserve"><value>{0} livres de {1}</value></data>
+  <data name="SystemLanguage" xml:space="preserve"><value>Idioma do sistema</value></data>
+  <data name="Tiles" xml:space="preserve"><value>_Mosaicos</value></data>
+  <data name="Type" xml:space="preserve"><value>Tipo</value></data>
+  <data name="Until" xml:space="preserve"><value>Até</value></data>
+  <data name="Up" xml:space="preserve"><value>Subir</value></data>
+  <data name="UsedSpace" xml:space="preserve"><value>Espaço usado</value></data>
+  <data name="VerifiedDamaged" xml:space="preserve"><value>Estes ficheiros estão danificados:
+{0}</value></data>
+  <data name="VerifiedHealthy" xml:space="preserve"><value>{0} ficheiro(s) verificado(s). Está tudo bem.</value></data>
+  <data name="Verifying" xml:space="preserve"><value>A verificar</value></data>
+  <data name="VerifyTitle" xml:space="preserve"><value>Verificar disco virtual</value></data>
+  <data name="Version" xml:space="preserve"><value>Versão {0}</value></data>
+  <data name="WelcomeText" xml:space="preserve"><value>Crie um disco virtual, ou abra um que já exista.</value></data>
+  <data name="WelcomeTitle" xml:space="preserve"><value>Bem-vindo ao FileBoxer</value></data>
+  <data name="WizardButton" xml:space="preserve"><value>Passo a passo…</value></data>
+  <data name="Yes" xml:space="preserve"><value>Sim</value></data>
+</root>

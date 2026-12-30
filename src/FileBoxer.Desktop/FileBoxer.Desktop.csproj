@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <Description>Manages FileBoxer virtual disks with a graphical interface.</Description>
+    <ApplicationIcon>Assets/fileboxer.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <NeutralLanguage>en-GB</NeutralLanguage>
+    <SatelliteResourceLanguages>en;pt-PT;fr-FR;es-ES</SatelliteResourceLanguages>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="FileBoxer.Desktop.Tests" />
+    <AvaloniaResource Include="Assets/**" />
+    <!-- The file association on Linux needs the icon as a separate file. -->
+    <Content Include="Assets/fileboxer.svg" Link="fileboxer.svg" CopyToOutputDirectory="PreserveNewest" />
+    <PackageReference Include="Avalonia" />
+    <PackageReference Include="Avalonia.Desktop" />
+    <PackageReference Include="Avalonia.Fonts.Inter" />
+    <PackageReference Include="Avalonia.Themes.Fluent" />
+    <PackageReference Include="CommunityToolkit.Mvvm" />
+    <ProjectReference Include="../FileBoxer/FileBoxer.csproj" />
+    <ProjectReference Include="../FileBoxer.Shell/FileBoxer.Shell.csproj" />
+  </ItemGroup>
+</Project>

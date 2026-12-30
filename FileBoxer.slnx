@@ -1,0 +1,22 @@
+<Solution>
+  <Folder Name="/docs/">
+    <File Path="AGENTS.md" />
+    <File Path="CLAUDE.md" />
+    <File Path="LICENSE" />
+    <File Path="README.md" />
+    <File Path="docs/architecture.md" />
+    <File Path="docs/cli.md" />
+    <File Path="docs/disk-format.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/FileBoxer/FileBoxer.csproj" />
+    <Project Path="src/FileBoxer.Cli/FileBoxer.Cli.csproj" />
+    <Project Path="src/FileBoxer.Desktop/FileBoxer.Desktop.csproj" />
+    <Project Path="src/FileBoxer.Shell/FileBoxer.Shell.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FileBoxer.Cli.Tests/FileBoxer.Cli.Tests.csproj" />
+    <Project Path="tests/FileBoxer.Desktop.Tests/FileBoxer.Desktop.Tests.csproj" />
+    <Project Path="tests/FileBoxer.Tests/FileBoxer.Tests.csproj" />
+  </Folder>
+</Solution>

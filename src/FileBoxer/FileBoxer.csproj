@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IsPackable>true</IsPackable>
+    <PackageId>FileBoxer</PackageId>
+    <Description>A virtual file system stored in a single file, with optional compression and authenticated encryption.</Description>
+    <PackageTags>virtual-file-system;vfs;container;encryption;compression;archive</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <IsAotCompatible>true</IsAotCompatible>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="/" />
+    <InternalsVisibleTo Include="FileBoxer.Tests" />
+  </ItemGroup>
+</Project>

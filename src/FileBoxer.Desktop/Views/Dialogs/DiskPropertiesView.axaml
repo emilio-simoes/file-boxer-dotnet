@@ -1,0 +1,54 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:FileBoxer.Desktop.ViewModels"
+             xmlns:d="using:FileBoxer.Desktop.ViewModels.Dialogs"
+             xmlns:c="using:FileBoxer.Desktop.Controls"
+             xmlns:l="using:FileBoxer.Desktop.Localization"
+             x:Class="FileBoxer.Desktop.Views.Dialogs.DiskPropertiesView"
+             x:DataType="d:DiskPropertiesViewModel">
+  <StackPanel Spacing="14" Width="480">
+    <Grid ColumnDefinitions="Auto,*" RowSpacing="8" RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto">
+      <TextBlock Classes="label" Grid.Row="0" Text="{l:Tr Label}" />
+      <TextBox Grid.Row="0" Grid.Column="1" Text="{Binding Label}" IsReadOnly="{Binding !CanEdit}" />
+      <TextBlock Classes="label" Grid.Row="1" Text="{l:Tr Owner}" IsVisible="{Binding Owner, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+      <SelectableTextBlock Classes="value" Grid.Row="1" Grid.Column="1" IsVisible="{Binding Owner, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" Text="{Binding Owner}" />
+      <TextBlock Classes="label" Grid.Row="2" Text="{l:Tr Location}" />
+      <SelectableTextBlock Classes="value" Grid.Row="2" Grid.Column="1" Text="{Binding Location}" />
+      <TextBlock Classes="label" Grid.Row="3" Text="{l:Tr CreatedOn}" />
+      <SelectableTextBlock Classes="value" Grid.Row="3" Grid.Column="1" Text="{Binding Created}" />
+      <TextBlock Classes="label" Grid.Row="4" Text="{l:Tr ClusterSize}" />
+      <SelectableTextBlock Classes="value" Grid.Row="4" Grid.Column="1" Text="{Binding ClusterSize}" />
+      <TextBlock Classes="label" Grid.Row="5" Text="{l:Tr Compressed}" />
+      <SelectableTextBlock Classes="value" Grid.Row="5" Grid.Column="1" Text="{Binding Compression}" />
+      <TextBlock Classes="label" Grid.Row="6" Text="{l:Tr Encrypted}" />
+      <SelectableTextBlock Classes="value" Grid.Row="6" Grid.Column="1" Text="{Binding Encryption}" />
+      <TextBlock Classes="label" Grid.Row="7" Text="{l:Tr Fragmentation}" />
+      <SelectableTextBlock Classes="value" Grid.Row="7" Grid.Column="1" Text="{Binding Fragmentation}" />
+    </Grid>
+    <Separator />
+    <Grid ColumnDefinitions="Auto,*" ColumnSpacing="24">
+      <Panel Width="120" Height="120">
+        <c:UsageChart Fraction="{Binding UsedFraction}" UsedBrush="{DynamicResource DiskIconBrush}" FreeBrush="{DynamicResource SystemControlBackgroundBaseLowBrush}" />
+        <TextBlock Text="{Binding UsedPercentage}" FontSize="18" FontWeight="SemiBold" HorizontalAlignment="Center" VerticalAlignment="Center" />
+      </Panel>
+      <Grid Grid.Column="1" ColumnDefinitions="Auto,Auto,*" RowDefinitions="Auto,Auto,Auto" RowSpacing="8" ColumnSpacing="8" VerticalAlignment="Center">
+        <Border Width="12" Height="12" CornerRadius="3" Background="{DynamicResource DiskIconBrush}" VerticalAlignment="Center" />
+        <TextBlock Grid.Column="1" Classes="label" Text="{l:Tr UsedSpace}" />
+        <SelectableTextBlock Grid.Column="2" Classes="value" Text="{Binding Used}" />
+        <Border Grid.Row="1" Width="12" Height="12" CornerRadius="3" Background="{DynamicResource SystemControlBackgroundBaseLowBrush}" VerticalAlignment="Center" />
+        <TextBlock Grid.Row="1" Grid.Column="1" Classes="label" Text="{l:Tr FreeSpace}" />
+        <SelectableTextBlock Grid.Row="1" Grid.Column="2" Classes="value" Text="{Binding Free}" />
+        <TextBlock Grid.Row="2" Grid.Column="1" Classes="label" Text="{l:Tr MaximumSize}" />
+        <SelectableTextBlock Grid.Row="2" Grid.Column="2" Classes="value" Text="{Binding Total}" />
+      </Grid>
+    </Grid>
+    <TextBlock Classes="error" Text="{Binding Error}" IsVisible="{Binding Error, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+    <DockPanel>
+      <Button DockPanel.Dock="Left" Content="{l:Tr ChangePassword}" Command="{Binding ChangePasswordCommand}" IsVisible="{Binding CanChangePassword}" />
+      <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8">
+      <Button Classes="dialog accent" Content="{l:Tr Ok}" Command="{Binding AcceptCommand}" IsDefault="True" />
+      <Button Classes="dialog" Content="{l:Tr Cancel}" Command="{Binding CloseCommand}" />
+    </StackPanel>
+    </DockPanel>
+  </StackPanel>
+</UserControl>

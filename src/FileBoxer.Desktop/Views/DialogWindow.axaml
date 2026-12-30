@@ -1,0 +1,14 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:FileBoxer.Desktop.ViewModels.Dialogs"
+        x:Class="FileBoxer.Desktop.Views.DialogWindow"
+        x:DataType="vm:DialogViewModel"
+        Title="{Binding Title}"
+        Icon="/Assets/fileboxer.ico"
+        CanResize="{Binding CanResize}"
+        CanMinimize="False"
+        ShowInTaskbar="False"
+        SizeToContent="WidthAndHeight"
+        WindowStartupLocation="CenterOwner">
+  <ContentControl Content="{Binding}" Margin="16" />
+</Window>

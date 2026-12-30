@@ -1,0 +1,18 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:FileBoxer.Desktop.ViewModels"
+             xmlns:d="using:FileBoxer.Desktop.ViewModels.Dialogs"
+             xmlns:c="using:FileBoxer.Desktop.Controls"
+             xmlns:l="using:FileBoxer.Desktop.Localization"
+             x:Class="FileBoxer.Desktop.Views.Dialogs.InputView"
+             x:DataType="d:InputViewModel">
+  <StackPanel Spacing="10" Width="380">
+    <TextBlock Text="{Binding Label}" />
+    <TextBox Text="{Binding Value}" Name="First" />
+    <TextBlock Classes="error" Text="{Binding Error}" IsVisible="{Binding Error, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8">
+      <Button Classes="dialog accent" Content="{l:Tr Ok}" Command="{Binding AcceptCommand}" IsDefault="True" />
+      <Button Classes="dialog" Content="{l:Tr Cancel}" Command="{Binding CloseCommand}" />
+    </StackPanel>
+  </StackPanel>
+</UserControl>

@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="About" xml:space="preserve"><value>About FileBoxer</value></data>
+  <data name="AboutText" xml:space="preserve"><value>Keeps files in compressed and encrypted virtual disks.</value></data>
+  <data name="AccessedOn" xml:space="preserve"><value>Accessed</value></data>
+  <data name="AddFiles" xml:space="preserve"><value>Add files</value></data>
+  <data name="Address" xml:space="preserve"><value>Address</value></data>
+  <data name="Advanced" xml:space="preserve"><value>Advanced</value></data>
+  <data name="AdvancedModeButton" xml:space="preserve"><value>Advanced mode…</value></data>
+  <data name="Algorithm" xml:space="preserve"><value>Algorithm</value></data>
+  <data name="AllFiles" xml:space="preserve"><value>All files</value></data>
+  <data name="And" xml:space="preserve"><value>and</value></data>
+  <data name="AtLeast" xml:space="preserve"><value>At least</value></data>
+  <data name="AtMost" xml:space="preserve"><value>At most</value></data>
+  <data name="Attributes" xml:space="preserve"><value>Attributes</value></data>
+  <data name="Author" xml:space="preserve"><value>by {0}</value></data>
+  <data name="Back" xml:space="preserve"><value>Back</value></data>
+  <data name="BackingUp" xml:space="preserve"><value>Creating the backup</value></data>
+  <data name="BackupChooseDisk" xml:space="preserve"><value>Choose the virtual disk to back up</value></data>
+  <data name="BackupCreated" xml:space="preserve"><value>The backup was saved in {0}.</value></data>
+  <data name="BackupFiles" xml:space="preserve"><value>FileBoxer backups</value></data>
+  <data name="BackupTitle" xml:space="preserve"><value>Back up virtual disk</value></data>
+  <data name="Between" xml:space="preserve"><value>Between</value></data>
+  <data name="Browse" xml:space="preserve"><value>Browse…</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="CaseSensitive" xml:space="preserve"><value>Match case</value></data>
+  <data name="ChangeFolder" xml:space="preserve"><value>Change folder</value></data>
+  <data name="ChangePassword" xml:space="preserve"><value>Change password</value></data>
+  <data name="ChangePasswordHint" xml:space="preserve"><value>Existing backups of this disk keep the previous password.</value></data>
+  <data name="ClearLog" xml:space="preserve"><value>_Clear log</value></data>
+  <data name="Close" xml:space="preserve"><value>Close</value></data>
+  <data name="CloseAll" xml:space="preserve"><value>_Close all</value></data>
+  <data name="ClusterSize" xml:space="preserve"><value>Cluster size</value></data>
+  <data name="Compress" xml:space="preserve"><value>Compress the files</value></data>
+  <data name="Compressed" xml:space="preserve"><value>Compressed</value></data>
+  <data name="ConfirmDelete" xml:space="preserve"><value>Permanently delete {0} item(s)? This cannot be undone.</value></data>
+  <data name="ConfirmFormat" xml:space="preserve"><value>Permanently delete everything in “{0}”, including the recycle bin? This cannot be undone.</value></data>
+  <data name="ConfirmPassword" xml:space="preserve"><value>Confirm password</value></data>
+  <data name="ConfirmReadOnly" xml:space="preserve"><value>Do you want to continue anyway?</value></data>
+  <data name="ConfirmRecycle" xml:space="preserve"><value>Send {0} item(s) to the recycle bin?</value></data>
+  <data name="ConfirmReplace" xml:space="preserve"><value>Do you want to replace existing files?</value></data>
+  <data name="ConfirmRestoreDefaults" xml:space="preserve"><value>Do you want to go back to the original options?</value></data>
+  <data name="Contents" xml:space="preserve"><value>Contents</value></data>
+  <data name="Copy" xml:space="preserve"><value>Copy</value></data>
+  <data name="Copying" xml:space="preserve"><value>Copying</value></data>
+  <data name="CopyTo" xml:space="preserve"><value>Copy to…</value></data>
+  <data name="Create" xml:space="preserve"><value>Create</value></data>
+  <data name="CreatedOn" xml:space="preserve"><value>Created</value></data>
+  <data name="CreateFolder" xml:space="preserve"><value>Create folder</value></data>
+  <data name="CurrentPassword" xml:space="preserve"><value>Current password</value></data>
+  <data name="CustomSize" xml:space="preserve"><value>Size</value></data>
+  <data name="Cut" xml:space="preserve"><value>Cut</value></data>
+  <data name="Date" xml:space="preserve"><value>Date</value></data>
+  <data name="DebugWindow" xml:space="preserve"><value>De_bug window</value></data>
+  <data name="Defragmented" xml:space="preserve"><value>Defragmented. The size went from {0} to {1}.</value></data>
+  <data name="Defragmenting" xml:space="preserve"><value>Defragmenting</value></data>
+  <data name="Delete" xml:space="preserve"><value>Delete</value></data>
+  <data name="DetailsView" xml:space="preserve"><value>_Details</value></data>
+  <data name="DiskClosed" xml:space="preserve"><value>{0} was closed.</value></data>
+  <data name="DiskFiles" xml:space="preserve"><value>FileBoxer virtual disks</value></data>
+  <data name="DiskOpened" xml:space="preserve"><value>{0} was opened.</value></data>
+  <data name="DiskProperties" xml:space="preserve"><value>Virtual disk properties</value></data>
+  <data name="DoNotAskAgain" xml:space="preserve"><value>Do not show this again</value></data>
+  <data name="EmptyFolder" xml:space="preserve"><value>There is nothing here.</value></data>
+  <data name="EmptyRecycleBin" xml:space="preserve"><value>Empty recycle bin</value></data>
+  <data name="Encrypt" xml:space="preserve"><value>Encrypt the disk with a password</value></data>
+  <data name="Encrypted" xml:space="preserve"><value>Encrypted</value></data>
+  <data name="Equal" xml:space="preserve"><value>Equal to</value></data>
+  <data name="Error" xml:space="preserve"><value>Error</value></data>
+  <data name="ErrorAccessDenied" xml:space="preserve"><value>You do not have permission to do this.</value></data>
+  <data name="ErrorAlreadyExists" xml:space="preserve"><value>“{0}” already exists.</value></data>
+  <data name="ErrorBusy" xml:space="preserve"><value>The disk is busy. Try again in a moment.</value></data>
+  <data name="ErrorDamaged" xml:space="preserve"><value>The file is damaged.</value></data>
+  <data name="ErrorDiskFull" xml:space="preserve"><value>There is not enough space in the virtual disk.</value></data>
+  <data name="ErrorDiskIsOpen" xml:space="preserve"><value>That virtual disk is open. Close it first.</value></data>
+  <data name="ErrorFolderMissing" xml:space="preserve"><value>The folder does not exist.</value></data>
+  <data name="ErrorInvalidDateRange" xml:space="preserve"><value>Choose valid dates. The second one cannot be before the first.</value></data>
+  <data name="ErrorInvalidName" xml:space="preserve"><value>The name is not valid. It cannot be empty, too long or contain “/” or “\”.</value></data>
+  <data name="ErrorInvalidOperation" xml:space="preserve"><value>This operation is not possible here.</value></data>
+  <data name="ErrorInvalidPattern" xml:space="preserve"><value>The regular expression is not valid.</value></data>
+  <data name="ErrorInvalidSize" xml:space="preserve"><value>Write a valid size, such as 500 MB. The minimum is {0}.</value></data>
+  <data name="ErrorInvalidSizeRange" xml:space="preserve"><value>Write valid sizes, such as 10 KB. The second one cannot be less than the first.</value></data>
+  <data name="ErrorLocationMissing" xml:space="preserve"><value>Choose where to save the virtual disk.</value></data>
+  <data name="ErrorNotADisk" xml:space="preserve"><value>The file is not a FileBoxer file.</value></data>
+  <data name="ErrorNotFound" xml:space="preserve"><value>“{0}” does not exist.</value></data>
+  <data name="ErrorOther" xml:space="preserve"><value>The operation failed: {0}</value></data>
+  <data name="ErrorPasswordMissing" xml:space="preserve"><value>The password cannot be empty.</value></data>
+  <data name="ErrorPasswordsDiffer" xml:space="preserve"><value>The passwords are not the same.</value></data>
+  <data name="ErrorPasswordWrong" xml:space="preserve"><value>The password is wrong.</value></data>
+  <data name="ErrorReadOnly" xml:space="preserve"><value>“{0}” is read-only.</value></data>
+  <data name="ErrorReport" xml:space="preserve"><value>Error report</value></data>
+  <data name="ErrorReportComments" xml:space="preserve"><value>What were you doing when this happened? (optional)</value></data>
+  <data name="ErrorReportDetails" xml:space="preserve"><value>Details</value></data>
+  <data name="ErrorReportSaved" xml:space="preserve"><value>The report was saved. You can attach it when you report the problem:</value></data>
+  <data name="ErrorReportText" xml:space="preserve"><value>Something went wrong in FileBoxer. You can save a report to help fix it. Nothing is sent automatically.</value></data>
+  <data name="ErrorUnsupportedVersion" xml:space="preserve"><value>This file was created by an incompatible version of FileBoxer. Use that version to export the files and add them to a new virtual disk.</value></data>
+  <data name="ExactSize" xml:space="preserve"><value>{0} ({1:N0} bytes)</value></data>
+  <data name="Export" xml:space="preserve"><value>Export</value></data>
+  <data name="ExportedTo" xml:space="preserve"><value>Exported to {0}.</value></data>
+  <data name="Exporting" xml:space="preserve"><value>Exporting</value></data>
+  <data name="ExportTo" xml:space="preserve"><value>Choose the folder to export to</value></data>
+  <data name="File" xml:space="preserve"><value>File</value></data>
+  <data name="FilesAndFolders" xml:space="preserve"><value>Files and folders</value></data>
+  <data name="FileType" xml:space="preserve"><value>{0} file</value></data>
+  <data name="Finish" xml:space="preserve"><value>Finish</value></data>
+  <data name="FinishedPage" xml:space="preserve"><value>The virtual disk is ready</value></data>
+  <data name="FinishedPageText" xml:space="preserve"><value>Press “Finish” to start using it.</value></data>
+  <data name="Folder" xml:space="preserve"><value>Folder</value></data>
+  <data name="FolderContents" xml:space="preserve"><value>{0} file(s), {1} folder(s)</value></data>
+  <data name="FolderTree" xml:space="preserve"><value>_Folders</value></data>
+  <data name="FormatTitle" xml:space="preserve"><value>Format virtual disk</value></data>
+  <data name="Forward" xml:space="preserve"><value>Forward</value></data>
+  <data name="Fragmentation" xml:space="preserve"><value>Fragmentation</value></data>
+  <data name="FreeSpace" xml:space="preserve"><value>Free space</value></data>
+  <data name="General" xml:space="preserve"><value>General</value></data>
+  <data name="Go" xml:space="preserve"><value>Go</value></data>
+  <data name="Hidden" xml:space="preserve"><value>Hidden</value></data>
+  <data name="ImportFolder" xml:space="preserve"><value>Import folder</value></data>
+  <data name="Importing" xml:space="preserve"><value>Importing</value></data>
+  <data name="Label" xml:space="preserve"><value>Label</value></data>
+  <data name="Language" xml:space="preserve"><value>Language</value></data>
+  <data name="LargeIcons" xml:space="preserve"><value>L_arge icons</value></data>
+  <data name="LibraryVersion" xml:space="preserve"><value>FileBoxer library {0}</value></data>
+  <data name="ListView" xml:space="preserve"><value>_List</value></data>
+  <data name="Location" xml:space="preserve"><value>Location</value></data>
+  <data name="LocationPage" xml:space="preserve"><value>Location</value></data>
+  <data name="LocationPageText" xml:space="preserve"><value>Choose where to save the file that will hold the virtual disk, and how to identify it.</value></data>
+  <data name="LogFolder" xml:space="preserve"><value>Folder for reports</value></data>
+  <data name="LogSaved" xml:space="preserve"><value>The log was saved in {0}.</value></data>
+  <data name="MatchContains" xml:space="preserve"><value>Contains the text</value></data>
+  <data name="MatchExact" xml:space="preserve"><value>Exact name</value></data>
+  <data name="MatchRegex" xml:space="preserve"><value>Regular expression</value></data>
+  <data name="MatchType" xml:space="preserve"><value>Search type:</value></data>
+  <data name="MatchWildcard" xml:space="preserve"><value>Pattern (* and ?)</value></data>
+  <data name="MaximumSize" xml:space="preserve"><value>Maximum size</value></data>
+  <data name="MenuAbout" xml:space="preserve"><value>_About FileBoxer</value></data>
+  <data name="MenuAddFiles" xml:space="preserve"><value>_Add files…</value></data>
+  <data name="MenuBackup" xml:space="preserve"><value>_Back up virtual disk…</value></data>
+  <data name="MenuBackupThis" xml:space="preserve"><value>Back up _this virtual disk…</value></data>
+  <data name="MenuClose" xml:space="preserve"><value>_Close virtual disk</value></data>
+  <data name="MenuCreateFolder" xml:space="preserve"><value>_Create folder…</value></data>
+  <data name="MenuDebug" xml:space="preserve"><value>De_bug</value></data>
+  <data name="MenuDefragment" xml:space="preserve"><value>_Defragment virtual disk</value></data>
+  <data name="MenuDisk" xml:space="preserve"><value>Virtual _disk</value></data>
+  <data name="MenuDiskProperties" xml:space="preserve"><value>_Properties of the virtual disk…</value></data>
+  <data name="MenuEdit" xml:space="preserve"><value>_Edit</value></data>
+  <data name="MenuExit" xml:space="preserve"><value>E_xit</value></data>
+  <data name="MenuExport" xml:space="preserve"><value>_Export…</value></data>
+  <data name="MenuFile" xml:space="preserve"><value>_File</value></data>
+  <data name="MenuFormat" xml:space="preserve"><value>_Format virtual disk…</value></data>
+  <data name="MenuHelp" xml:space="preserve"><value>_Help</value></data>
+  <data name="MenuImport" xml:space="preserve"><value>_Import folder…</value></data>
+  <data name="MenuNew" xml:space="preserve"><value>_New virtual disk…</value></data>
+  <data name="MenuOpen" xml:space="preserve"><value>_Open virtual disk…</value></data>
+  <data name="MenuOptions" xml:space="preserve"><value>_Options…</value></data>
+  <data name="MenuRecent" xml:space="preserve"><value>_Recent files</value></data>
+  <data name="MenuRestore" xml:space="preserve"><value>_Restore virtual disk…</value></data>
+  <data name="MenuTools" xml:space="preserve"><value>_Tools</value></data>
+  <data name="MenuVerify" xml:space="preserve"><value>_Verify virtual disk</value></data>
+  <data name="MenuView" xml:space="preserve"><value>_View</value></data>
+  <data name="MenuWindow" xml:space="preserve"><value>_Window</value></data>
+  <data name="ModifiedOn" xml:space="preserve"><value>Modified</value></data>
+  <data name="MoreOptions" xml:space="preserve"><value>More options</value></data>
+  <data name="MoveTo" xml:space="preserve"><value>Move to…</value></data>
+  <data name="Moving" xml:space="preserve"><value>Moving</value></data>
+  <data name="Name" xml:space="preserve"><value>Name</value></data>
+  <data name="NewDiskFileName" xml:space="preserve"><value>New virtual disk</value></data>
+  <data name="NewDiskTitle" xml:space="preserve"><value>New virtual disk</value></data>
+  <data name="NewFolder" xml:space="preserve"><value>New folder</value></data>
+  <data name="NewPassword" xml:space="preserve"><value>New password</value></data>
+  <data name="Next" xml:space="preserve"><value>Next</value></data>
+  <data name="No" xml:space="preserve"><value>No</value></data>
+  <data name="Ok" xml:space="preserve"><value>OK</value></data>
+  <data name="OnDay" xml:space="preserve"><value>On</value></data>
+  <data name="OnlyFiles" xml:space="preserve"><value>Only files</value></data>
+  <data name="OnlyFolders" xml:space="preserve"><value>Only folders</value></data>
+  <data name="OpenDisk" xml:space="preserve"><value>Open virtual disk</value></data>
+  <data name="OpenDisks" xml:space="preserve"><value>_Open virtual disks</value></data>
+  <data name="OpenEntry" xml:space="preserve"><value>_Open</value></data>
+  <data name="OpenFolder" xml:space="preserve"><value>Open folder</value></data>
+  <data name="OperationCancelled" xml:space="preserve"><value>Cancelled: {0}</value></data>
+  <data name="OptionAdvancedMode" xml:space="preserve"><value>Create virtual disks with a single form instead of step by step</value></data>
+  <data name="OptionAssociation" xml:space="preserve"><value>Open .fbox files with this application</value></data>
+  <data name="OptionDebugMode" xml:space="preserve"><value>Debug mode</value></data>
+  <data name="OptionDoubleClick" xml:space="preserve"><value>Double-clicking a file shows its properties instead of exporting it</value></data>
+  <data name="OptionErrorReports" xml:space="preserve"><value>Offer to save a report when an error happens</value></data>
+  <data name="OptionErrorReportsHint" xml:space="preserve"><value>Reports are only saved on this computer. They do not include the contents of your files.</value></data>
+  <data name="Options" xml:space="preserve"><value>Options</value></data>
+  <data name="OptionSaveLog" xml:space="preserve"><value>Save the debug log on exit</value></data>
+  <data name="OptionShowHidden" xml:space="preserve"><value>Show hidden files</value></data>
+  <data name="OptionsPage" xml:space="preserve"><value>Compression and size</value></data>
+  <data name="OptionsPageText" xml:space="preserve"><value>The file only takes the space that its contents need, up to the maximum size.</value></data>
+  <data name="Others" xml:space="preserve"><value>Others</value></data>
+  <data name="Owner" xml:space="preserve"><value>Owner</value></data>
+  <data name="Password" xml:space="preserve"><value>Password</value></data>
+  <data name="PasswordChanged" xml:space="preserve"><value>The password was changed.</value></data>
+  <data name="PasswordPrompt" xml:space="preserve"><value>Enter the password of the virtual disk:</value></data>
+  <data name="PasswordTitle" xml:space="preserve"><value>Password</value></data>
+  <data name="Paste" xml:space="preserve"><value>Paste</value></data>
+  <data name="Previous" xml:space="preserve"><value>Previous</value></data>
+  <data name="Properties" xml:space="preserve"><value>Properties</value></data>
+  <data name="PropertiesOf" xml:space="preserve"><value>Properties of {0}</value></data>
+  <data name="ReadOnly" xml:space="preserve"><value>Read-only</value></data>
+  <data name="RecycleBin" xml:space="preserve"><value>Recycle bin</value></data>
+  <data name="Refresh" xml:space="preserve"><value>Refresh</value></data>
+  <data name="Rename" xml:space="preserve"><value>Rename</value></data>
+  <data name="RestoreChooseBackup" xml:space="preserve"><value>Choose the backup to restore</value></data>
+  <data name="RestoreDefaults" xml:space="preserve"><value>Restore defaults</value></data>
+  <data name="RestoreSelected" xml:space="preserve"><value>Restore selected items</value></data>
+  <data name="RestoreTitle" xml:space="preserve"><value>Restore virtual disk</value></data>
+  <data name="Restoring" xml:space="preserve"><value>Restoring the backup</value></data>
+  <data name="ResultsFound" xml:space="preserve"><value>Results found: {0}</value></data>
+  <data name="SaveAndClearLog" xml:space="preserve"><value>Save _and clear log</value></data>
+  <data name="SaveLog" xml:space="preserve"><value>_Save log</value></data>
+  <data name="SaveLogOnExit" xml:space="preserve"><value>Save log on e_xit</value></data>
+  <data name="SaveReport" xml:space="preserve"><value>Save report</value></data>
+  <data name="Search" xml:space="preserve"><value>Search</value></data>
+  <data name="SearchFolder" xml:space="preserve"><value>Folder:</value></data>
+  <data name="SearchIn" xml:space="preserve"><value>Search in {0}</value></data>
+  <data name="SearchMenu" xml:space="preserve"><value>_Search…</value></data>
+  <data name="SearchPattern" xml:space="preserve"><value>What to search for</value></data>
+  <data name="SecurityPage" xml:space="preserve"><value>Security</value></data>
+  <data name="SecurityPageText" xml:space="preserve"><value>An encrypted virtual disk can only be opened with its password. If you forget it, there is no way to recover the files.</value></data>
+  <data name="SelectAll" xml:space="preserve"><value>Select _all</value></data>
+  <data name="SelectionStatus" xml:space="preserve"><value>{0} selected, {1}</value></data>
+  <data name="SendToRecycleBin" xml:space="preserve"><value>Send to recycle bin</value></data>
+  <data name="Since" xml:space="preserve"><value>Since</value></data>
+  <data name="Size" xml:space="preserve"><value>Size</value></data>
+  <data name="SizeCd" xml:space="preserve"><value>CD ({0})</value></data>
+  <data name="SizeCustom" xml:space="preserve"><value>Another size</value></data>
+  <data name="SizeDefault" xml:space="preserve"><value>Default ({0})</value></data>
+  <data name="SizeDvd" xml:space="preserve"><value>DVD ({0})</value></data>
+  <data name="SizeExample" xml:space="preserve"><value>For example, 500 MB</value></data>
+  <data name="SizeOnDisk" xml:space="preserve"><value>Size on disk</value></data>
+  <data name="SizeUnits" xml:space="preserve"><value>B,KB,MB,GB,TB,PB,EB</value></data>
+  <data name="SmallIcons" xml:space="preserve"><value>S_mall icons</value></data>
+  <data name="SpaceStatus" xml:space="preserve"><value>{0} free of {1}</value></data>
+  <data name="SystemLanguage" xml:space="preserve"><value>System language</value></data>
+  <data name="Tiles" xml:space="preserve"><value>_Tiles</value></data>
+  <data name="Type" xml:space="preserve"><value>Type</value></data>
+  <data name="Until" xml:space="preserve"><value>Until</value></data>
+  <data name="Up" xml:space="preserve"><value>Up</value></data>
+  <data name="UsedSpace" xml:space="preserve"><value>Used space</value></data>
+  <data name="VerifiedDamaged" xml:space="preserve"><value>These files are damaged:
+{0}</value></data>
+  <data name="VerifiedHealthy" xml:space="preserve"><value>{0} file(s) checked. Everything is fine.</value></data>
+  <data name="Verifying" xml:space="preserve"><value>Verifying</value></data>
+  <data name="VerifyTitle" xml:space="preserve"><value>Verify virtual disk</value></data>
+  <data name="Version" xml:space="preserve"><value>Version {0}</value></data>
+  <data name="WelcomeText" xml:space="preserve"><value>Create a virtual disk, or open one that already exists.</value></data>
+  <data name="WelcomeTitle" xml:space="preserve"><value>Welcome to FileBoxer</value></data>
+  <data name="WizardButton" xml:space="preserve"><value>Step by step…</value></data>
+  <data name="Yes" xml:space="preserve"><value>Yes</value></data>
+</root>

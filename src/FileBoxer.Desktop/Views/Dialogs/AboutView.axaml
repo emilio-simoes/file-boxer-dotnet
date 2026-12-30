@@ -1,0 +1,19 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:FileBoxer.Desktop.ViewModels"
+             xmlns:d="using:FileBoxer.Desktop.ViewModels.Dialogs"
+             xmlns:c="using:FileBoxer.Desktop.Controls"
+             xmlns:l="using:FileBoxer.Desktop.Localization"
+             x:Class="FileBoxer.Desktop.Views.Dialogs.AboutView"
+             x:DataType="d:AboutViewModel">
+  <StackPanel Spacing="8" Width="340">
+    <Image Source="/Assets/fileboxer.png" Width="112" Height="112" />
+    <TextBlock Classes="heading" Text="FileBoxer" HorizontalAlignment="Center" />
+    <TextBlock Text="{l:Tr AboutText}" TextWrapping="Wrap" TextAlignment="Center" Margin="0,0,0,8" />
+    <TextBlock Text="{Binding Version}" HorizontalAlignment="Center" />
+    <TextBlock Text="{Binding LibraryVersion}" HorizontalAlignment="Center" />
+    <TextBlock Text="{Binding Runtime}" HorizontalAlignment="Center" Opacity="0.7" />
+    <TextBlock Text="{Binding Author}" HorizontalAlignment="Center" />
+    <Button Classes="dialog accent" Content="{l:Tr Ok}" Command="{Binding CloseCommand}" IsDefault="True" HorizontalAlignment="Center" Margin="0,10,0,0" />
+  </StackPanel>
+</UserControl>

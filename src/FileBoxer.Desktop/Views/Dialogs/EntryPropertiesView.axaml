@@ -1,0 +1,51 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:FileBoxer.Desktop.ViewModels"
+             xmlns:d="using:FileBoxer.Desktop.ViewModels.Dialogs"
+             xmlns:c="using:FileBoxer.Desktop.Controls"
+             xmlns:l="using:FileBoxer.Desktop.Localization"
+             x:Class="FileBoxer.Desktop.Views.Dialogs.EntryPropertiesView"
+             x:DataType="d:EntryPropertiesViewModel">
+  <StackPanel Spacing="14" Width="460">
+    <Grid ColumnDefinitions="Auto,*" ColumnSpacing="14">
+      <c:Icon Key="{Binding IconKey}" Size="40" />
+      <TextBox Grid.Column="1" Text="{Binding Name}" IsReadOnly="{Binding !CanEdit}" VerticalAlignment="Center" AutomationProperties.Name="{l:Tr Name}" />
+    </Grid>
+    <Separator />
+    <Grid ColumnDefinitions="Auto,*" RowSpacing="8" RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto">
+      <TextBlock Classes="label" Grid.Row="0" Text="{l:Tr Type}" />
+      <SelectableTextBlock Classes="value" Grid.Row="0" Grid.Column="1" Text="{Binding TypeText}" />
+      <TextBlock Classes="label" Grid.Row="1" Text="{l:Tr Location}" />
+      <SelectableTextBlock Classes="value" Grid.Row="1" Grid.Column="1" Text="{Binding Location}" />
+      <TextBlock Classes="label" Grid.Row="2" Text="{l:Tr Size}" />
+      <SelectableTextBlock Classes="value" Grid.Row="2" Grid.Column="1" Text="{Binding Size}" />
+      <TextBlock Classes="label" Grid.Row="3" Text="{l:Tr SizeOnDisk}" IsVisible="{Binding SizeOnDisk, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+      <SelectableTextBlock Classes="value" Grid.Row="3" Grid.Column="1" IsVisible="{Binding SizeOnDisk, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" Text="{Binding SizeOnDisk}" />
+      <TextBlock Classes="label" Grid.Row="4" Text="{l:Tr Contents}" IsVisible="{Binding Contents, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+      <SelectableTextBlock Classes="value" Grid.Row="4" Grid.Column="1" IsVisible="{Binding Contents, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" Text="{Binding Contents}" />
+      <TextBlock Classes="label" Grid.Row="5" Text="{l:Tr Owner}" IsVisible="{Binding Owner, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+      <SelectableTextBlock Classes="value" Grid.Row="5" Grid.Column="1" IsVisible="{Binding Owner, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" Text="{Binding Owner}" />
+      <TextBlock Classes="label" Grid.Row="6" Text="{l:Tr CreatedOn}" />
+      <SelectableTextBlock Classes="value" Grid.Row="6" Grid.Column="1" Text="{Binding Created}" />
+      <TextBlock Classes="label" Grid.Row="7" Text="{l:Tr ModifiedOn}" />
+      <SelectableTextBlock Classes="value" Grid.Row="7" Grid.Column="1" Text="{Binding Modified}" />
+      <TextBlock Classes="label" Grid.Row="8" Text="{l:Tr AccessedOn}" />
+      <SelectableTextBlock Classes="value" Grid.Row="8" Grid.Column="1" Text="{Binding Accessed}" />
+      <TextBlock Classes="label" Grid.Row="9" Text="{l:Tr Compressed}" IsVisible="{Binding Compressed, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+      <SelectableTextBlock Classes="value" Grid.Row="9" Grid.Column="1" IsVisible="{Binding Compressed, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" Text="{Binding Compressed}" />
+      <TextBlock Classes="label" Grid.Row="10" Text="{l:Tr Encrypted}" />
+      <SelectableTextBlock Classes="value" Grid.Row="10" Grid.Column="1" Text="{Binding Encrypted}" />
+    </Grid>
+    <Separator />
+    <StackPanel Orientation="Horizontal" Spacing="20" IsEnabled="{Binding CanEdit}">
+      <TextBlock Classes="label" Text="{l:Tr Attributes}" />
+      <CheckBox Content="{l:Tr ReadOnly}" IsChecked="{Binding IsReadOnly}" />
+      <CheckBox Content="{l:Tr Hidden}" IsChecked="{Binding IsHidden}" />
+    </StackPanel>
+    <TextBlock Classes="error" Text="{Binding Error}" IsVisible="{Binding Error, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8">
+      <Button Classes="dialog accent" Content="{l:Tr Ok}" Command="{Binding AcceptCommand}" IsDefault="True" />
+      <Button Classes="dialog" Content="{l:Tr Cancel}" Command="{Binding CloseCommand}" />
+    </StackPanel>
+  </StackPanel>
+</UserControl>

@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="Avalonia.Headless.NUnit" />
+    <PackageReference Include="Avalonia.Skia" />
+    <ProjectReference Include="../../src/FileBoxer.Desktop/FileBoxer.Desktop.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,50 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:FileBoxer.Desktop.ViewModels"
+             xmlns:d="using:FileBoxer.Desktop.ViewModels.Dialogs"
+             xmlns:c="using:FileBoxer.Desktop.Controls"
+             xmlns:l="using:FileBoxer.Desktop.Localization"
+             x:Class="FileBoxer.Desktop.Views.Dialogs.OptionsView"
+             x:DataType="d:OptionsViewModel">
+  <StackPanel Spacing="14" Width="520">
+    <TabControl Padding="0,12,0,0" MinHeight="250">
+      <TabControl.Styles>
+        <Style Selector="TabItem"><Setter Property="FontSize" Value="15" /></Style>
+      </TabControl.Styles>
+      <TabItem Header="{l:Tr General}">
+        <StackPanel Spacing="10">
+          <Grid ColumnDefinitions="Auto,*" RowSpacing="8" RowDefinitions="Auto">
+      <TextBlock Classes="label" Grid.Row="0" Text="{l:Tr Language}" />
+      <ComboBox Grid.Row="0" Grid.Column="1" ItemsSource="{Binding Languages}" SelectedItem="{Binding Language}" HorizontalAlignment="Stretch" />
+    </Grid>
+          <CheckBox Content="{l:Tr OptionShowHidden}" IsChecked="{Binding ShowHidden}" />
+          <CheckBox Content="{l:Tr OptionDoubleClick}" IsChecked="{Binding DoubleClickShowsProperties}" />
+          <CheckBox Content="{l:Tr OptionDebugMode}" IsChecked="{Binding DebugMode}" />
+          <CheckBox Content="{l:Tr OptionSaveLog}" IsChecked="{Binding SaveLogOnExit}" IsEnabled="{Binding DebugMode}" Margin="24,0,0,0" />
+          <Grid ColumnDefinitions="Auto,*" RowSpacing="8" RowDefinitions="Auto">
+      <TextBlock Classes="label" Grid.Row="0" Text="{l:Tr LogFolder}" />
+      <DockPanel Grid.Row="0" Grid.Column="1"><Button DockPanel.Dock="Right" Content="{l:Tr Browse}" Command="{Binding BrowseCommand}" Margin="8,0,0,0" /><TextBox Text="{Binding LogFolder}" /></DockPanel>
+    </Grid>
+        </StackPanel>
+      </TabItem>
+      <TabItem Header="{l:Tr Advanced}">
+        <StackPanel Spacing="10">
+          <CheckBox Content="{l:Tr OptionAdvancedMode}" IsChecked="{Binding AdvancedMode}" />
+          <CheckBox Content="{l:Tr OptionAssociation}" IsChecked="{Binding IsAssociated}" IsVisible="{Binding CanAssociate}" />
+          <Button Content="{l:Tr RestoreDefaults}" Command="{Binding RestoreDefaultsCommand}" Margin="0,10,0,0" />
+        </StackPanel>
+      </TabItem>
+      <TabItem Header="{l:Tr Others}">
+        <StackPanel Spacing="10">
+          <CheckBox Content="{l:Tr OptionErrorReports}" IsChecked="{Binding OfferErrorReports}" />
+          <TextBlock Text="{l:Tr OptionErrorReportsHint}" TextWrapping="Wrap" FontSize="12" Opacity="0.7" />
+        </StackPanel>
+      </TabItem>
+    </TabControl>
+    <TextBlock Classes="error" Text="{Binding Error}" IsVisible="{Binding Error, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8">
+      <Button Classes="dialog accent" Content="{l:Tr Ok}" Command="{Binding AcceptCommand}" IsDefault="True" />
+      <Button Classes="dialog" Content="{l:Tr Cancel}" Command="{Binding CloseCommand}" />
+    </StackPanel>
+  </StackPanel>
+</UserControl>

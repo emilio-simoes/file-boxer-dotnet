@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../../src/FileBoxer/FileBoxer.csproj" />
+  </ItemGroup>
+</Project>

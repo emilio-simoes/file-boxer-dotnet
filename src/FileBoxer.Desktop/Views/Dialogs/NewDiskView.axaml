@@ -1,0 +1,113 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:FileBoxer.Desktop.ViewModels"
+             xmlns:d="using:FileBoxer.Desktop.ViewModels.Dialogs"
+             xmlns:c="using:FileBoxer.Desktop.Controls"
+             xmlns:l="using:FileBoxer.Desktop.Localization"
+             x:Class="FileBoxer.Desktop.Views.Dialogs.NewDiskView"
+             x:DataType="d:NewDiskViewModel">
+  <StackPanel Spacing="14" Width="540">
+    <!-- Step by step -->
+    <Panel IsVisible="{Binding IsWizard}" MinHeight="250">
+      <StackPanel Spacing="14" IsVisible="{Binding IsLocationPage}">
+        <TextBlock Classes="heading" Text="{l:Tr LocationPage}" />
+        <TextBlock Text="{l:Tr LocationPageText}" TextWrapping="Wrap" />
+        <Grid ColumnDefinitions="Auto,*" RowSpacing="8" RowDefinitions="Auto,Auto,Auto">
+      <TextBlock Classes="label" Grid.Row="0" Text="{l:Tr Location}" />
+      <DockPanel Grid.Row="0" Grid.Column="1"><Button DockPanel.Dock="Right" Content="{l:Tr Browse}" Command="{Binding BrowseCommand}" Margin="8,0,0,0" /><TextBox Text="{Binding Location}" /></DockPanel>
+      <TextBlock Classes="label" Grid.Row="1" Text="{l:Tr Label}" />
+      <TextBox Grid.Row="1" Grid.Column="1" Text="{Binding Label}" />
+      <TextBlock Classes="label" Grid.Row="2" Text="{l:Tr Owner}" />
+      <TextBox Grid.Row="2" Grid.Column="1" Text="{Binding Owner}" />
+    </Grid>
+      </StackPanel>
+      <StackPanel Spacing="12" IsVisible="{Binding IsSecurityPage}">
+        <TextBlock Classes="heading" Text="{l:Tr SecurityPage}" />
+        <TextBlock Text="{l:Tr SecurityPageText}" TextWrapping="Wrap" />
+        <CheckBox Content="{l:Tr Encrypt}" IsChecked="{Binding IsEncrypted}" />
+        <Grid ColumnDefinitions="Auto,*" RowSpacing="8" RowDefinitions="Auto,Auto,Auto" IsEnabled="{Binding IsEncrypted}">
+      <TextBlock Classes="label" Grid.Row="0" Text="{l:Tr Algorithm}" />
+      <ComboBox Grid.Row="0" Grid.Column="1" ItemsSource="{Binding Encryptions}" SelectedItem="{Binding Encryption}" HorizontalAlignment="Stretch" />
+      <TextBlock Classes="label" Grid.Row="1" Text="{l:Tr Password}" />
+      <TextBox Grid.Row="1" Grid.Column="1" Text="{Binding Password}" PasswordChar="●" Classes="revealPasswordButton" />
+      <TextBlock Classes="label" Grid.Row="2" Text="{l:Tr ConfirmPassword}" />
+      <TextBox Grid.Row="2" Grid.Column="1" Text="{Binding Confirmation}" PasswordChar="●" Classes="revealPasswordButton" />
+    </Grid>
+      </StackPanel>
+      <StackPanel Spacing="12" IsVisible="{Binding IsOptionsPage}">
+        <TextBlock Classes="heading" Text="{l:Tr OptionsPage}" />
+        <TextBlock Text="{l:Tr OptionsPageText}" TextWrapping="Wrap" />
+        <CheckBox Content="{l:Tr Compress}" IsChecked="{Binding IsCompressed}" />
+        <Grid ColumnDefinitions="Auto,*" RowSpacing="8" RowDefinitions="Auto" IsEnabled="{Binding IsCompressed}">
+      <TextBlock Classes="label" Grid.Row="0" Text="{l:Tr Algorithm}" />
+      <ComboBox Grid.Row="0" Grid.Column="1" ItemsSource="{Binding Compressions}" SelectedItem="{Binding Compression}" HorizontalAlignment="Stretch" />
+    </Grid>
+        <Grid ColumnDefinitions="Auto,*" RowSpacing="8" RowDefinitions="Auto,Auto,Auto">
+      <TextBlock Classes="label" Grid.Row="0" Text="{l:Tr MaximumSize}" />
+      <ComboBox Grid.Row="0" Grid.Column="1" ItemsSource="{Binding MaximumSizes}" SelectedItem="{Binding MaximumSize}" HorizontalAlignment="Stretch" />
+      <TextBlock Classes="label" Grid.Row="1" Text="{l:Tr CustomSize}" IsVisible="{Binding IsCustomSize}" />
+      <TextBox Grid.Row="1" Grid.Column="1" IsVisible="{Binding IsCustomSize}" Text="{Binding CustomSize}" PlaceholderText="{l:Tr SizeExample}" />
+      <TextBlock Classes="label" Grid.Row="2" Text="{l:Tr ClusterSize}" />
+      <ComboBox Grid.Row="2" Grid.Column="1" ItemsSource="{Binding ClusterSizes}" SelectedItem="{Binding ClusterSize}" HorizontalAlignment="Stretch" />
+    </Grid>
+      </StackPanel>
+      <StackPanel Spacing="14" IsVisible="{Binding IsFinishedPage}">
+        <TextBlock Classes="heading" Text="{l:Tr FinishedPage}" />
+        <TextBlock Text="{l:Tr FinishedPageText}" TextWrapping="Wrap" />
+        <TextBlock Text="{Binding Location}" FontWeight="SemiBold" TextWrapping="Wrap" />
+      </StackPanel>
+    </Panel>
+
+    <!-- Everything at once -->
+    <StackPanel Spacing="12" IsVisible="{Binding IsAdvanced}">
+      <Grid ColumnDefinitions="Auto,*" RowSpacing="8" RowDefinitions="Auto,Auto,Auto">
+      <TextBlock Classes="label" Grid.Row="0" Text="{l:Tr Location}" />
+      <DockPanel Grid.Row="0" Grid.Column="1"><Button DockPanel.Dock="Right" Content="{l:Tr Browse}" Command="{Binding BrowseCommand}" Margin="8,0,0,0" /><TextBox Text="{Binding Location}" /></DockPanel>
+      <TextBlock Classes="label" Grid.Row="1" Text="{l:Tr Label}" />
+      <TextBox Grid.Row="1" Grid.Column="1" Text="{Binding Label}" />
+      <TextBlock Classes="label" Grid.Row="2" Text="{l:Tr Owner}" />
+      <TextBox Grid.Row="2" Grid.Column="1" Text="{Binding Owner}" />
+    </Grid>
+      <Grid ColumnDefinitions="Auto,*" RowSpacing="8" RowDefinitions="Auto,Auto,Auto">
+      <TextBlock Classes="label" Grid.Row="0" Text="{l:Tr MaximumSize}" />
+      <ComboBox Grid.Row="0" Grid.Column="1" ItemsSource="{Binding MaximumSizes}" SelectedItem="{Binding MaximumSize}" HorizontalAlignment="Stretch" />
+      <TextBlock Classes="label" Grid.Row="1" Text="{l:Tr CustomSize}" IsVisible="{Binding IsCustomSize}" />
+      <TextBox Grid.Row="1" Grid.Column="1" IsVisible="{Binding IsCustomSize}" Text="{Binding CustomSize}" PlaceholderText="{l:Tr SizeExample}" />
+      <TextBlock Classes="label" Grid.Row="2" Text="{l:Tr ClusterSize}" />
+      <ComboBox Grid.Row="2" Grid.Column="1" ItemsSource="{Binding ClusterSizes}" SelectedItem="{Binding ClusterSize}" HorizontalAlignment="Stretch" />
+    </Grid>
+      <CheckBox Content="{l:Tr Compress}" IsChecked="{Binding IsCompressed}" />
+      <Grid ColumnDefinitions="Auto,*" RowSpacing="8" RowDefinitions="Auto" IsEnabled="{Binding IsCompressed}">
+      <TextBlock Classes="label" Grid.Row="0" Text="{l:Tr Algorithm}" />
+      <ComboBox Grid.Row="0" Grid.Column="1" ItemsSource="{Binding Compressions}" SelectedItem="{Binding Compression}" HorizontalAlignment="Stretch" />
+    </Grid>
+      <CheckBox Content="{l:Tr Encrypt}" IsChecked="{Binding IsEncrypted}" />
+      <Grid ColumnDefinitions="Auto,*" RowSpacing="8" RowDefinitions="Auto,Auto,Auto" IsEnabled="{Binding IsEncrypted}">
+      <TextBlock Classes="label" Grid.Row="0" Text="{l:Tr Algorithm}" />
+      <ComboBox Grid.Row="0" Grid.Column="1" ItemsSource="{Binding Encryptions}" SelectedItem="{Binding Encryption}" HorizontalAlignment="Stretch" />
+      <TextBlock Classes="label" Grid.Row="1" Text="{l:Tr Password}" />
+      <TextBox Grid.Row="1" Grid.Column="1" Text="{Binding Password}" PasswordChar="●" Classes="revealPasswordButton" />
+      <TextBlock Classes="label" Grid.Row="2" Text="{l:Tr ConfirmPassword}" />
+      <TextBox Grid.Row="2" Grid.Column="1" Text="{Binding Confirmation}" PasswordChar="●" Classes="revealPasswordButton" />
+    </Grid>
+    </StackPanel>
+
+    <TextBlock Classes="error" Text="{Binding Error}" IsVisible="{Binding Error, Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+    <ProgressBar IsIndeterminate="True" IsVisible="{Binding IsCreating}" />
+    <DockPanel IsVisible="{Binding IsWizard}">
+      <Button DockPanel.Dock="Left" Content="{l:Tr AdvancedModeButton}" Command="{Binding UseAdvancedModeCommand}" IsVisible="{Binding !IsFinishedPage}" />
+      <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8">
+        <Button Classes="dialog" Content="{l:Tr Previous}" Command="{Binding PreviousCommand}" IsVisible="{Binding !IsFinishedPage}" />
+        <Button Classes="dialog accent" Content="{Binding AcceptText}" Command="{Binding NextCommand}" IsDefault="{Binding IsWizard}" />
+        <Button Classes="dialog" Content="{l:Tr Cancel}" Command="{Binding CloseCommand}" IsVisible="{Binding !IsFinishedPage}" />
+      </StackPanel>
+    </DockPanel>
+    <DockPanel IsVisible="{Binding IsAdvanced}">
+      <Button DockPanel.Dock="Left" Content="{l:Tr WizardButton}" Command="{Binding UseWizardCommand}" />
+      <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8">
+        <Button Classes="dialog accent" Content="{l:Tr Create}" Command="{Binding CreateCommand}" IsDefault="{Binding IsAdvanced}" />
+        <Button Classes="dialog" Content="{l:Tr Cancel}" Command="{Binding CloseCommand}" />
+      </StackPanel>
+    </DockPanel>
+  </StackPanel>
+</UserControl>

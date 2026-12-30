@@ -1,0 +1,182 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:FileBoxer.Desktop.ViewModels"
+             xmlns:c="using:FileBoxer.Desktop.Controls"
+             xmlns:l="using:FileBoxer.Desktop.Localization"
+             xmlns:v="using:FileBoxer.Desktop.Views"
+             x:Class="FileBoxer.Desktop.Views.DiskView"
+             x:DataType="vm:DiskViewModel">
+  <UserControl.Resources>
+    <!-- The lists share the box to write a new name. -->
+    <ControlTheme x:Key="RenameBox" TargetType="v:RenameBox" BasedOn="{StaticResource {x:Type TextBox}}" x:DataType="vm:EntryViewModel">
+      <Setter Property="Text" Value="{Binding NewName}" />
+      <Setter Property="IsVisible" Value="{Binding IsRenaming}" />
+      <Setter Property="Padding" Value="4,1" />
+      <Setter Property="MinHeight" Value="0" />
+      <Setter Property="MinWidth" Value="90" />
+      <Setter Property="VerticalAlignment" Value="Center" />
+    </ControlTheme>
+
+    <DataTemplate x:Key="DetailsTemplate" x:DataType="vm:EntryViewModel">
+      <c:ColumnsPanel Height="24">
+        <DockPanel Margin="0,0,8,0">
+          <c:Icon Key="{Binding IconKey}" Margin="0,0,8,0" />
+          <Panel>
+            <TextBlock Text="{Binding Name}" IsVisible="{Binding !IsRenaming}" TextTrimming="CharacterEllipsis" VerticalAlignment="Center" />
+            <v:RenameBox Theme="{StaticResource RenameBox}" />
+          </Panel>
+        </DockPanel>
+        <TextBlock Text="{Binding SizeText}" VerticalAlignment="Center" TextAlignment="Right" Margin="0,0,16,0" />
+        <TextBlock Text="{Binding TypeText}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" Margin="6,0,8,0" />
+        <TextBlock Text="{Binding DateText}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" Margin="6,0,0,0" />
+      </c:ColumnsPanel>
+    </DataTemplate>
+    <DataTemplate x:Key="LargeIconsTemplate" x:DataType="vm:EntryViewModel">
+      <StackPanel Width="96" Height="92" Spacing="4" ToolTip.Tip="{Binding ToolTip}">
+        <c:Icon Key="{Binding IconKey}" Size="48" />
+        <TextBlock Text="{Binding Name}" IsVisible="{Binding !IsRenaming}" TextAlignment="Center" TextWrapping="Wrap" MaxLines="2" TextTrimming="CharacterEllipsis" />
+        <v:RenameBox Theme="{StaticResource RenameBox}" />
+      </StackPanel>
+    </DataTemplate>
+    <DataTemplate x:Key="SmallIconsTemplate" x:DataType="vm:EntryViewModel">
+      <DockPanel Width="170" Height="22" ToolTip.Tip="{Binding ToolTip}">
+        <c:Icon Key="{Binding IconKey}" Margin="0,0,6,0" />
+        <Panel>
+          <TextBlock Text="{Binding Name}" IsVisible="{Binding !IsRenaming}" TextTrimming="CharacterEllipsis" VerticalAlignment="Center" />
+          <v:RenameBox Theme="{StaticResource RenameBox}" />
+        </Panel>
+      </DockPanel>
+    </DataTemplate>
+    <DataTemplate x:Key="TilesTemplate" x:DataType="vm:EntryViewModel">
+      <DockPanel Width="230" Height="48" ToolTip.Tip="{Binding ToolTip}">
+        <c:Icon Key="{Binding IconKey}" Size="40" Margin="0,0,8,0" />
+        <StackPanel VerticalAlignment="Center">
+          <TextBlock Text="{Binding Name}" IsVisible="{Binding !IsRenaming}" TextTrimming="CharacterEllipsis" FontWeight="SemiBold" />
+          <v:RenameBox Theme="{StaticResource RenameBox}" />
+          <TextBlock Text="{Binding Details}" FontSize="12" Opacity="0.7" TextTrimming="CharacterEllipsis" />
+        </StackPanel>
+      </DockPanel>
+    </DataTemplate>
+
+    <ItemsPanelTemplate x:Key="RowsPanel"><VirtualizingStackPanel /></ItemsPanelTemplate>
+    <ItemsPanelTemplate x:Key="WrapPanel"><WrapPanel /></ItemsPanelTemplate>
+    <ItemsPanelTemplate x:Key="SidewaysPanel"><WrapPanel Orientation="Vertical" /></ItemsPanelTemplate>
+  </UserControl.Resources>
+
+  <UserControl.Styles>
+    <Style Selector="ListBox#List ListBoxItem" x:DataType="vm:EntryViewModel">
+      <Setter Property="Padding" Value="8,1" />
+      <Setter Property="AutomationProperties.Name" Value="{Binding Name}" />
+      <Setter Property="v:DiskView.IsDimmed" Value="{Binding IsHidden}" />
+    </Style>
+    <Style Selector="ListBoxItem[(v|DiskView.IsDimmed)=True]">
+      <Setter Property="Opacity" Value="0.5" />
+    </Style>
+    <Style Selector="ListBoxItem.drop, TreeViewItem.drop">
+      <Setter Property="Background" Value="{DynamicResource SystemControlHighlightListAccentLowBrush}" />
+    </Style>
+    <Style Selector="Button.header">
+      <Setter Property="Background" Value="Transparent" />
+      <Setter Property="Padding" Value="6,3" />
+      <Setter Property="FontSize" Value="12" />
+      <Setter Property="HorizontalAlignment" Value="Stretch" />
+      <Setter Property="CornerRadius" Value="0" />
+    </Style>
+    <Style Selector="GridSplitter.column">
+      <Setter Property="Background" Value="{DynamicResource SystemControlBackgroundBaseLowBrush}" />
+      <Setter Property="Width" Value="1" />
+      <Setter Property="MinWidth" Value="1" />
+      <Setter Property="Margin" Value="0,4" />
+    </Style>
+    <Style Selector="TreeView TreeViewItem" x:DataType="vm:TreeNodeViewModel">
+      <Setter Property="IsExpanded" Value="{Binding IsExpanded, Mode=TwoWay}" />
+      <Setter Property="AutomationProperties.Name" Value="{Binding Name}" />
+    </Style>
+  </UserControl.Styles>
+
+  <Panel>
+    <DockPanel IsEnabled="{Binding !Operations.IsBusy}">
+      <DockPanel DockPanel.Dock="Top" Margin="6,4">
+        <StackPanel DockPanel.Dock="Left" Orientation="Horizontal" Margin="0,0,6,0">
+          <Button Classes="tool" Command="{Binding GoBackCommand}" ToolTip.Tip="{l:Tr Back}" AutomationProperties.Name="{l:Tr Back}"><c:Icon Key="BackIcon" /></Button>
+          <Button Classes="tool" Command="{Binding GoForwardCommand}" ToolTip.Tip="{l:Tr Forward}" AutomationProperties.Name="{l:Tr Forward}"><c:Icon Key="ForwardIcon" /></Button>
+          <Button Classes="tool" Command="{Binding GoUpCommand}" ToolTip.Tip="{l:Tr Up}" AutomationProperties.Name="{l:Tr Up}"><c:Icon Key="UpIcon" /></Button>
+          <Button Classes="tool" Command="{Binding RefreshCommand}" ToolTip.Tip="{l:Tr Refresh}" AutomationProperties.Name="{l:Tr Refresh}"><c:Icon Key="RefreshIcon" /></Button>
+        </StackPanel>
+        <Button DockPanel.Dock="Right" Content="{l:Tr Go}" Command="{Binding GoToAddressCommand}" Margin="6,0,0,0" />
+        <TextBox Text="{Binding Address}" Name="AddressBox" AutomationProperties.Name="{l:Tr Address}">
+          <TextBox.KeyBindings>
+            <KeyBinding Gesture="Enter" Command="{Binding GoToAddressCommand}" />
+          </TextBox.KeyBindings>
+        </TextBox>
+      </DockPanel>
+
+      <Grid ColumnDefinitions="Auto,Auto,*" Name="Panes">
+        <TreeView Name="Tree" ItemsSource="{Binding Nodes}" SelectedItem="{Binding SelectedNode}" Width="220" DragDrop.AllowDrop="True" AutoScrollToSelectedItem="True">
+          <TreeView.ItemTemplate>
+            <TreeDataTemplate DataType="vm:TreeNodeViewModel" ItemsSource="{Binding Children}">
+              <StackPanel Orientation="Horizontal" Spacing="6" Opacity="{Binding IsDimmed, Converter={x:Static v:DimmedConverter.Instance}}">
+                <c:Icon Key="{Binding IconKey}" />
+                <TextBlock Text="{Binding Name}" />
+              </StackPanel>
+            </TreeDataTemplate>
+          </TreeView.ItemTemplate>
+        </TreeView>
+        <GridSplitter Name="TreeSplitter" Grid.Column="1" Width="5" ResizeDirection="Columns" ResizeBehavior="PreviousAndNext" Background="Transparent" />
+
+        <DockPanel Grid.Column="2">
+          <Border DockPanel.Dock="Top" Name="Header" BorderThickness="0,0,0,1" BorderBrush="{DynamicResource SystemControlBackgroundBaseLowBrush}">
+            <Grid Name="HeaderGrid" Margin="8,0" ColumnDefinitions="3*,Auto,110,Auto,140,Auto,150">
+              <Button Classes="header" Command="{Binding SortCommand}" CommandParameter="{x:Static vm:SortColumn.Name}"><v:SortHeader Column="{x:Static vm:SortColumn.Name}" Label="{l:Tr Name}" /></Button>
+              <GridSplitter Classes="column" Grid.Column="1" ResizeDirection="Columns" />
+              <Button Classes="header" Grid.Column="2" Command="{Binding SortCommand}" CommandParameter="{x:Static vm:SortColumn.Size}"><v:SortHeader Column="{x:Static vm:SortColumn.Size}" Label="{l:Tr Size}" /></Button>
+              <GridSplitter Classes="column" Grid.Column="3" ResizeDirection="Columns" />
+              <Button Classes="header" Grid.Column="4" Command="{Binding SortCommand}" CommandParameter="{x:Static vm:SortColumn.Type}"><v:SortHeader Column="{x:Static vm:SortColumn.Type}" Label="{l:Tr Type}" /></Button>
+              <GridSplitter Classes="column" Grid.Column="5" ResizeDirection="Columns" />
+              <Button Classes="header" Grid.Column="6" Command="{Binding SortCommand}" CommandParameter="{x:Static vm:SortColumn.Date}"><v:SortHeader Column="{x:Static vm:SortColumn.Date}" Label="{l:Tr Date}" /></Button>
+            </Grid>
+          </Border>
+          <Panel>
+            <ListBox Name="List" ItemsSource="{Binding Entries}" SelectedItems="{Binding Selection}" SelectionMode="Multiple" Background="Transparent" DragDrop.AllowDrop="True">
+              <ListBox.ContextMenu>
+                <ContextMenu>
+                  <MenuItem Header="{l:Tr OpenEntry}" Command="{Binding OpenCommand}" FontWeight="SemiBold" />
+                  <Separator />
+                  <MenuItem Header="{l:Tr RestoreSelected}" Command="{Binding RestoreCommand}" IsVisible="{Binding IsInRecycleBin}" />
+                  <MenuItem Header="{l:Tr EmptyRecycleBin}" Command="{Binding EmptyRecycleBinCommand}" IsVisible="{Binding IsInRecycleBin}" />
+                  <MenuItem Header="{l:Tr MenuAddFiles}" Command="{Binding AddFilesCommand}" IsVisible="{Binding !IsInRecycleBin}" />
+                  <MenuItem Header="{l:Tr MenuCreateFolder}" Command="{Binding CreateFolderCommand}" IsVisible="{Binding !IsInRecycleBin}" />
+                  <MenuItem Header="{l:Tr MenuImport}" Command="{Binding AddFolderCommand}" IsVisible="{Binding !IsInRecycleBin}" />
+                  <MenuItem Header="{l:Tr MenuExport}" Command="{Binding ExportCommand}" IsVisible="{Binding !IsInRecycleBin}" />
+                  <Separator />
+                  <MenuItem Header="{l:Tr Cut}" Command="{Binding CutCommand}" InputGesture="Ctrl+X" IsVisible="{Binding !IsInRecycleBin}" />
+                  <MenuItem Header="{l:Tr Copy}" Command="{Binding CopyCommand}" InputGesture="Ctrl+C" IsVisible="{Binding !IsInRecycleBin}" />
+                  <MenuItem Header="{l:Tr Paste}" Command="{Binding PasteCommand}" InputGesture="Ctrl+V" IsVisible="{Binding !IsInRecycleBin}" />
+                  <MenuItem Header="{l:Tr MoveTo}" Command="{Binding MoveToCommand}" IsVisible="{Binding !IsInRecycleBin}" />
+                  <MenuItem Header="{l:Tr CopyTo}" Command="{Binding CopyToCommand}" IsVisible="{Binding !IsInRecycleBin}" />
+                  <Separator IsVisible="{Binding !IsInRecycleBin}" />
+                  <MenuItem Header="{l:Tr Rename}" Command="{Binding BeginRenameCommand}" InputGesture="F2" IsVisible="{Binding !IsInRecycleBin}" />
+                  <MenuItem Header="{l:Tr SendToRecycleBin}" Command="{Binding RecycleCommand}" InputGesture="Delete" IsVisible="{Binding !IsInRecycleBin}" />
+                  <MenuItem Header="{l:Tr Delete}" Command="{Binding DeleteCommand}" InputGesture="Shift+Delete" />
+                  <Separator />
+                  <MenuItem Header="{l:Tr Properties}" Command="{Binding ShowSelectionPropertiesCommand}" InputGesture="Ctrl+P" />
+                </ContextMenu>
+              </ListBox.ContextMenu>
+            </ListBox>
+            <TextBlock Text="{l:Tr EmptyFolder}" IsVisible="{Binding !Entries.Count}" IsHitTestVisible="False" Opacity="0.6" HorizontalAlignment="Center" Margin="0,40,0,0" />
+          </Panel>
+        </DockPanel>
+      </Grid>
+    </DockPanel>
+
+    <Border IsVisible="{Binding Operations.IsBusy}" Name="Progress" HorizontalAlignment="Center" VerticalAlignment="Center" Width="420" Padding="18"
+            Background="{DynamicResource SystemControlBackgroundAltHighBrush}" BorderBrush="{DynamicResource SystemControlForegroundBaseMediumLowBrush}" BorderThickness="1" CornerRadius="6">
+      <StackPanel Spacing="10">
+        <TextBlock Text="{Binding Operations.Description}" FontWeight="SemiBold" />
+        <ProgressBar Value="{Binding Operations.Percentage}" ShowProgressText="True" />
+        <TextBlock Text="{Binding Operations.CurrentItem}" FontSize="12" Opacity="0.75" TextTrimming="PathSegmentEllipsis" />
+        <Button Content="{l:Tr Cancel}" Command="{Binding Operations.CancelCommand}" HorizontalAlignment="Right" />
+      </StackPanel>
+    </Border>
+  </Panel>
+</UserControl>

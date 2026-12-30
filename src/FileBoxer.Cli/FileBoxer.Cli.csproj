@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>fbox</AssemblyName>
+    <Description>Manages FileBoxer virtual disks from the command line.</Description>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <PackAsTool>true</PackAsTool>
+    <PackageId>FileBoxer.Cli</PackageId>
+    <ToolCommandName>fbox</ToolCommandName>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="/" />
+    <InternalsVisibleTo Include="FileBoxer.Cli.Tests" />
+    <PackageReference Include="System.CommandLine" />
+    <ProjectReference Include="../FileBoxer/FileBoxer.csproj" />
+    <ProjectReference Include="../FileBoxer.Shell/FileBoxer.Shell.csproj" />
+  </ItemGroup>
+</Project>
