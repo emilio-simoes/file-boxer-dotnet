@@ -1,0 +1,52 @@
+name: Publish
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: The tag to publish, such as v1.0.0
+        required: true
+
+permissions:
+  contents: read
+  id-token: write # nuget.org uses it to check that the request comes from this workflow
+
+jobs:
+  publish:
+    name: Publish to nuget.org
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      DOTNET_CLI_TELEMETRY_OPTOUT: true
+      DOTNET_NOLOGO: true
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: refs/tags/${{ inputs.tag }}
+      - uses: actions/setup-dotnet@v6
+        with:
+          global-json-file: global.json
+      - name: Check that the tag matches the version
+        env:
+          TAG: ${{ inputs.tag }}
+        run: |
+          version=$(dotnet msbuild src/FileBoxer -getProperty:Version)
+          if [ "$TAG" != "v$version" ]; then
+            echo "::error::The tag is $TAG, but the version of the packages is $version."
+            exit 1
+          fi
+      - run: dotnet build --configuration Release -p:ContinuousIntegrationBuild=true
+      - run: dotnet test --no-build --configuration Release
+      - run: dotnet pack src/FileBoxer --no-build --configuration Release --output artifacts
+      - run: dotnet pack src/FileBoxer.Cli --no-build --configuration Release --output artifacts
+      - name: Get a temporary key from nuget.org
+        id: login
+        uses: NuGet/login@v1
+        with:
+          user: ${{ vars.NUGET_USER }}
+      - name: Upload the packages
+        env:
+          NUGET_API_KEY: ${{ steps.login.outputs.NUGET_API_KEY }}
+        run: >
+          dotnet nuget push "artifacts/*.nupkg" --api-key "$NUGET_API_KEY"
+          --source https://api.nuget.org/v3/index.json --skip-duplicate
