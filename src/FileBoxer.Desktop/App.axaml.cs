@@ -2,6 +2,7 @@ using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Controls.ApplicationLifetimes;
 using Avalonia.Markup.Xaml;
+using Avalonia.Platform.Storage;
 using Avalonia.Threading;
 using FileBoxer.Desktop.Localization;
 using FileBoxer.Desktop.Services;
@@ -25,7 +26,7 @@ internal sealed class App : Application {
         base.OnFrameworkInitializationCompleted();
     }
 
-    private static void Start(IClassicDesktopStyleApplicationLifetime desktop) {
+    private void Start(IClassicDesktopStyleApplicationLifetime desktop) {
         JsonSettingsStore settings = new(Path.Combine(AppSettings.DefaultFolder, "settings.json"));
         Localizer.Instance.SetLanguage(settings.Current.Language);
 
@@ -42,10 +43,17 @@ internal sealed class App : Application {
             _ = reporter.HandleAsync(e.Exception);
         };
 
-        window.Opened += async (_, _) => {
-            foreach (string path in (desktop.Args ?? []).Where(argument => !argument.StartsWith('-'))) {
-                await main.OpenAsync(path);
-            }
-        };
+        OpenRequests requests = new(main.OpenAsync);
+        _ = requests.AddAsync((desktop.Args ?? []).Where(argument => !argument.StartsWith('-')));
+        window.Opened += async (_, _) => await requests.StartAsync();
+
+        // macOS does not use arguments to say which files to open, and may ask for more while the application is running.
+        if (this.TryGetFeature<IActivatableLifetime>() is { } activation) {
+            activation.Activated += async (_, e) => {
+                if (e is FileActivatedEventArgs files) {
+                    await requests.AddAsync(files.Files.Select(file => file.TryGetLocalPath()).OfType<string>());
+                }
+            };
+        }
     }
 }
