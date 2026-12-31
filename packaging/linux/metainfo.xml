@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.emilio_simoes.FileBoxerDotnet</id>
+  <name>FileBoxer</name>
+  <summary>Keep files in compressed and encrypted virtual disks</summary>
+  <developer id="io.github.emilio_simoes">
+    <name>Emílio Simões</name>
+  </developer>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <description>
+    <p>FileBoxer keeps files in virtual disks: single files that hold a compressed and encrypted file system.</p>
+    <p>It has a recycle bin, search, backups and defragmentation, and can move files between disks. The fbox command does the same in a terminal.</p>
+  </description>
+  <launchable type="desktop-id">@ID@.desktop</launchable>
+  <icon type="stock">@ID@</icon>
+  <categories>
+    <category>Utility</category>
+    <category>Archiving</category>
+  </categories>
+  <url type="homepage">https://github.com/emilio-simoes/file-boxer-dotnet</url>
+  <url type="bugtracker">https://github.com/emilio-simoes/file-boxer-dotnet/issues</url>
+  <provides>
+    <binary>fbox</binary>
+    <mediatype>application/x-fileboxer-disk</mediatype>
+  </provides>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="@VERSION@" date="@DATE@"/>
+  </releases>
+</component>
