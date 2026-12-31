@@ -457,6 +457,8 @@ fbox dissociate
 
 Makes the system open `.fbox` files with the desktop application, or stop doing it. It only affects the current user, and works on Linux and Windows.
 
+The [install packages](install.md) make the association themselves, so these commands do not work in them.
+
 ```sh
 fbox associate ~/apps/FileBoxer.Desktop
 ```

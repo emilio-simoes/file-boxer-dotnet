@@ -17,20 +17,27 @@ This is the .NET implementation. The [format of the disks](docs/disk-format.md) 
 - **Complete**: recycle bin, search, backups, defragmentation, attributes, drag and drop, moving files between disks.
 - **In your language**: English, Portuguese, French and Spanish.
 
+## Install it
+
+The [releases](https://github.com/emilio-simoes/file-boxer-dotnet/releases) have packages for Windows, Linux and macOS, with the desktop application
+and the command line. They are not signed, so [read how to install them](docs/install.md).
+
+To install only the command line, with the .NET 11 SDK:
+
+```sh
+dotnet tool install --global FileBoxer.Cli
+```
+
 ## Use it
 
-It needs the [.NET 11 SDK](https://dotnet.microsoft.com/download).
+To run it from the source, it needs the [.NET 11 SDK](https://dotnet.microsoft.com/download).
 
 ```sh
 dotnet run --project src/FileBoxer.Desktop            # the desktop application
 dotnet run --project src/FileBoxer.Cli -- --help      # the command line
 ```
 
-To install the command line as `fbox`:
-
-```sh
-dotnet tool install --global FileBoxer.Cli
-```
+With the command line installed:
 
 ```sh
 export FILEBOXER_PASSWORD=...
@@ -51,6 +58,7 @@ Set `FILEBOXER_SCREENSHOTS` to an existing folder when testing to get an image o
 | Document | About |
 |---|---|
 | [src/FileBoxer/README.md](src/FileBoxer/README.md) | Using the library |
+| [docs/install.md](docs/install.md) | Installing the packages on each system |
 | [docs/cli.md](docs/cli.md) | The command line: scripts, passwords, exit codes |
 | [docs/architecture.md](docs/architecture.md) | The projects and why they are organised this way |
 | [docs/disk-format.md](docs/disk-format.md) | The format of a virtual disk, byte by byte |

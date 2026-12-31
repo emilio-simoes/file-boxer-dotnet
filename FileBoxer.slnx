@@ -7,6 +7,7 @@
     <File Path="docs/architecture.md" />
     <File Path="docs/cli.md" />
     <File Path="docs/disk-format.md" />
+    <File Path="docs/install.md" />
   </Folder>
   <Folder Name="/src/">
     <Project Path="src/FileBoxer/FileBoxer.csproj" />
