@@ -10,6 +10,7 @@ change travels through the code, and where to add things. The bytes of a virtual
 - [The command line](#the-command-line)
 - [The desktop application](#the-desktop-application)
 - [The tests](#the-tests)
+- [The install packages](#the-install-packages)
 - [How to add something](#how-to-add-something)
 - [Decisions](#decisions)
 
@@ -22,6 +23,7 @@ src/
   FileBoxer.Cli/       fbox, the command line
   FileBoxer.Desktop/   the Avalonia application
 tests/                 one test project for each of the library, the command line and the application
+packaging/             the install packages of each operating system
 ```
 
 ```mermaid
@@ -221,6 +223,23 @@ flowchart LR
 | `FileBoxer.Desktop.Tests` | View models with fake dialogs, and real windows without a screen, using Avalonia Headless |
 
 The tests of the application also check that every text exists in every language.
+
+## The install packages
+
+Every package has both applications and the .NET runtime, in one folder that `packaging/publish.sh` creates. The rest of `packaging` puts that folder in
+the format of each system:
+
+| Folder | Package | Tool | Builds on |
+|---|---|---|---|
+| `linux` | deb and rpm | nFPM | Linux |
+| `flatpak` | Flatpak | flatpak-builder | Linux |
+| `snap` | Snap | snapcraft, after `prepare.sh` | Linux |
+| `windows` | MSI | WiX, whose licence the project accepts | Windows |
+| `macos` | pkg | The tools of Xcode | macOS |
+
+`packaging/test.sh` checks a package that is installed. The Package workflow builds and tests all of them, and adds them to a release.
+
+The packages declare the association of `.fbox` files. They have a file called `installed-package`, which tells `FileBoxer.Shell` not to change it.
 
 ## How to add something
 
