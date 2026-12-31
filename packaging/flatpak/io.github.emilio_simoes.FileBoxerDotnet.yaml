@@ -1,0 +1,27 @@
+id: io.github.emilio_simoes.FileBoxerDotnet
+runtime: org.freedesktop.Platform
+runtime-version: '25.08'
+sdk: org.freedesktop.Sdk
+command: fileboxer
+finish-args:
+  - --share=ipc
+  - --socket=x11
+  - --device=dri
+  # The disks can be anywhere, and the fbox command receives paths instead of using file pickers.
+  - --filesystem=host
+modules:
+  - name: fileboxer
+    buildsystem: simple
+    build-options:
+      # The files are already built, and changing them could damage them.
+      no-debuginfo: true
+      strip: false
+    build-commands:
+      - mkdir -p /app/bin /app/lib /app/share
+      - cp -r app /app/lib/fileboxer
+      - cp -r share/. /app/share
+      - ln -s /app/lib/fileboxer/FileBoxer.Desktop /app/bin/fileboxer
+      - ln -s /app/lib/fileboxer/fbox /app/bin/fbox
+    sources:
+      - type: dir
+        path: ../../artifacts/flatpak/files
