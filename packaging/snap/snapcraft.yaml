@@ -1,0 +1,46 @@
+name: fileboxer-dotnet
+title: FileBoxer (.NET)
+summary: Keep files in compressed and encrypted virtual disks
+description: |
+  FileBoxer keeps files in virtual disks: single files that hold a compressed and encrypted file system.
+  It includes the desktop application and the command line, which is fileboxer-dotnet.fbox.
+adopt-info: fileboxer
+license: MIT
+icon: files/share/icons/hicolor/256x256/apps/fileboxer-dotnet.png
+base: core24
+grade: stable
+confinement: strict
+platforms:
+  amd64:
+
+apps:
+  fileboxer-dotnet:
+    command: lib/fileboxer/FileBoxer.Desktop
+    desktop: share/applications/fileboxer-dotnet.desktop
+    plugs: [desktop, desktop-legacy, wayland, x11, opengl, home, removable-media]
+  fbox:
+    command: lib/fileboxer/fbox
+    plugs: [home, removable-media]
+
+parts:
+  fileboxer:
+    plugin: dump
+    source: files
+    organize:
+      app: lib/fileboxer
+    override-pull: |
+      craftctl default
+      craftctl set version="$(cat version)"
+    # .NET and Avalonia load these while they are running, so snapcraft cannot find them.
+    stage-packages:
+      - libfontconfig1
+      - libice6
+      - libicu74
+      - libsm6
+      - libssl3t64
+      - libx11-6
+      - libxcursor1
+      - libxi6
+      - libxrandr2
+    prime:
+      - -version
