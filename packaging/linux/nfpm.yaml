@@ -1,0 +1,61 @@
+name: fileboxer-dotnet
+arch: amd64
+version: ${VERSION}
+release: 1
+section: utils
+maintainer: Emílio Simões <emilio-simoes@users.noreply.github.com>
+description: |
+  Keeps files in compressed and encrypted virtual disks.
+  It includes the FileBoxer desktop application and the fbox command.
+homepage: https://github.com/emilio-simoes/file-boxer-dotnet
+license: MIT
+
+contents:
+  - src: artifacts/linux/app/
+    dst: /opt/fileboxer-dotnet
+    type: tree
+  # A tree would also own the folders, which belong to other packages.
+  - src: artifacts/linux/share/applications/fileboxer-dotnet.desktop
+    dst: /usr/share/applications/fileboxer-dotnet.desktop
+  - src: artifacts/linux/share/metainfo/fileboxer-dotnet.metainfo.xml
+    dst: /usr/share/metainfo/fileboxer-dotnet.metainfo.xml
+  - src: artifacts/linux/share/mime/packages/fileboxer-dotnet.xml
+    dst: /usr/share/mime/packages/fileboxer-dotnet.xml
+  - src: artifacts/linux/share/icons/hicolor/scalable/apps/fileboxer-dotnet.svg
+    dst: /usr/share/icons/hicolor/scalable/apps/fileboxer-dotnet.svg
+  - src: artifacts/linux/share/icons/hicolor/256x256/apps/fileboxer-dotnet.png
+    dst: /usr/share/icons/hicolor/256x256/apps/fileboxer-dotnet.png
+  - src: /opt/fileboxer-dotnet/fbox
+    dst: /usr/bin/fbox
+    type: symlink
+
+# .NET and Avalonia load most of these while they are running, so no tool can find them.
+overrides:
+  deb:
+    depends:
+      - libc6
+      - libgcc-s1
+      - libstdc++6
+      - libssl3t64 | libssl3
+      - libicu78 | libicu76 | libicu74 | libicu72 | libicu70
+      - libfontconfig1
+      - libx11-6
+      - libice6
+      - libsm6
+      - libxcursor1
+      - libxi6
+      - libxrandr2
+  rpm:
+    depends:
+      - glibc
+      - libgcc
+      - libstdc++
+      - openssl-libs
+      - libicu
+      - fontconfig
+      - libX11
+      - libICE
+      - libSM
+      - libXcursor
+      - libXi
+      - libXrandr
