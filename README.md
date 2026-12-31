@@ -1,5 +1,10 @@
 # FileBoxer
 
+[![Build](https://github.com/emilio-simoes/file-boxer-dotnet/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/emilio-simoes/file-boxer-dotnet/actions/workflows/build.yml)
+[![FileBoxer on NuGet](https://img.shields.io/nuget/v/FileBoxer?label=FileBoxer)](https://www.nuget.org/packages/FileBoxer)
+[![FileBoxer.Cli on NuGet](https://img.shields.io/nuget/v/FileBoxer.Cli?label=FileBoxer.Cli)](https://www.nuget.org/packages/FileBoxer.Cli)
+[![Licence: MIT](https://img.shields.io/github/license/emilio-simoes/file-boxer-dotnet)](LICENSE)
+
 Keeps files in virtual disks: single files that hold a compressed and encrypted file system. There is a desktop application, a command line tool
 and a .NET library, and the first two are built on the third.
 
@@ -24,8 +29,7 @@ dotnet run --project src/FileBoxer.Cli -- --help      # the command line
 To install the command line as `fbox`:
 
 ```sh
-dotnet pack src/FileBoxer.Cli -o artifacts
-dotnet tool install --global FileBoxer.Cli --add-source artifacts
+dotnet tool install --global FileBoxer.Cli
 ```
 
 ```sh
