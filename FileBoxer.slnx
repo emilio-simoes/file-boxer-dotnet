@@ -4,6 +4,7 @@
     <File Path="CLAUDE.md" />
     <File Path="LICENSE" />
     <File Path="README.md" />
+    <File Path="SECURITY.md" />
     <File Path="docs/architecture.md" />
     <File Path="docs/cli.md" />
     <File Path="docs/disk-format.md" />
